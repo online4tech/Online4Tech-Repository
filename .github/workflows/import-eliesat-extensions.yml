@@ -1,0 +1,47 @@
+name: Online4Tech ElieSat Extensions Import
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "eliesat-import-start.flag"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: online4tech-eliesat-import
+  cancel-in-progress: false
+
+jobs:
+  import-eliesat-extensions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install transfer client
+        run: python -m pip install --disable-pip-version-check requests
+      - name: Import ElieSat extensions packages, scripts and artwork
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_REPO: online4tech/Online4Tech-Repository
+        run: python tools/catalog/import_eliesat_extensions.py
+      - name: Rebuild plugin, skin and backup indexes
+        run: python tools/catalog/build_upload_indexes.py
+      - name: Commit imported metadata, artwork, scripts and indexes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f plugins skins assets eliesat catalog/eliesat-extensions-import.json catalog/addons/plugins.json catalog/addons/skins.json catalog/uploads/backups.json
+          if git diff --cached --quiet; then
+            echo "No ElieSat import changes."
+          else
+            git commit -m "Import ElieSat extensions library"
+            git push
+          fi

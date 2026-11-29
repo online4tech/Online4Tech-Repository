@@ -1,0 +1,34 @@
+{
+  "id": "o4t-multicamadder",
+  "name": "O4T Multicamadder",
+  "description": "ملفات O4T Multicamadder — مستضافة بواسطة Online4Tech. المطور الأصلي: Emil Nabil. المصدر: https://github.com/emilnabil/download-plugins.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "Emil Nabil",
+  "source_repository": "https://github.com/emilnabil/download-plugins.git",
+  "source_commit": "f8dba746597d22ffe3060c171d4677b7b7f3e022",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-multicamadder--MultiCamAdder__MultiCamAdder_py3.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "MultiCamAdder_Dreambox.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-multicamadder--MultiCamAdder__MultiCamAdder_Dreambox.tar.gz",
+      "sha256": "ee44472f8042c9fcbedd30769314978993b6f3314050b17da1a7f051a1ad0b49"
+    },
+    {
+      "filename": "MultiCamAdder_py2.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-multicamadder--MultiCamAdder__MultiCamAdder_py2.tar.gz",
+      "sha256": "a889cf415bc4fd471dc32295076e89db1115334764d81c3a6cbf8bf7b7308265"
+    },
+    {
+      "filename": "MultiCamAdder_py3.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-multicamadder--MultiCamAdder__MultiCamAdder_py3.tar.gz",
+      "sha256": "85c934bbc1356eeaf6c8781966b349cc0254334301046a210ec540c0f9adf9f2"
+    }
+  ]
+}

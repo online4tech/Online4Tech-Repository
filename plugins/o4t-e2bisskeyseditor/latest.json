@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-e2bisskeyseditor--e2Bisskeyseditor__e2Bisskeyseditor.tar.gz",
+  "sha256": "7a9c8272ff66c3bec0647c15b9530ee7077b7ccd6c36a10f23fac10f6b817025",
+  "compatibility_status": "unverified"
+}

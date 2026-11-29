@@ -1,0 +1,24 @@
+{
+  "id": "o4t-linuxsat25",
+  "name": "O4T Linuxsat25",
+  "description": "ملفات O4T Linuxsat25 — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat / MOHAMED_OS / Levi45 / fairbird",
+  "source_repository": "https://gitlab.com/eliesat/softcams.git",
+  "source_commit": "66046cfea31144243714b4a6666931e001fc4453",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-linuxsat25--linuxsat25__oscam-11.725-emu-r798.ipk",
+  "package_format": "ipk",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "oscam-11.725-emu-r798.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-linuxsat25--linuxsat25__oscam-11.725-emu-r798.ipk",
+      "sha256": "23f6418029e879baada70131cc45912eb04c8cd45a1fc2dac989411351a7b5ab"
+    }
+  ]
+}

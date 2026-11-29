@@ -1,0 +1,24 @@
+{
+  "id": "o4t-cccaminfo",
+  "name": "O4T Cccaminfo",
+  "description": "ملفات O4T Cccaminfo — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-cccaminfo--cccaminfo__cccaminfo.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "cccaminfo.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-cccaminfo--cccaminfo__cccaminfo.tar.gz",
+      "sha256": "8563c59c1f24ee74aba79cdf860693889faf5c35abfecbf6d69bc3e4f1cfdbe4"
+    }
+  ]
+}

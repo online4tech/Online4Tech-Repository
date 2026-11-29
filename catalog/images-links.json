@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-29T22:01:41.277381+00:00",
+  "hosted_by": "Online4Tech",
+  "note": "Official Enigma2 image download links (no binaries hosted).",
+  "images": [
+    {
+      "developer": "ElieSat",
+      "name": "OpenATV Image (8.0 / 8.1 Live)",
+      "site": "images.mynonpublic.com",
+      "version": "8.0"
+    },
+    {
+      "developer": "ElieSat",
+      "name": "OpenPLi Image (9.2 Live)",
+      "site": "downloads.openpli.org",
+      "version": "9.2"
+    },
+    {
+      "developer": "ElieSat",
+      "name": "OpenBH Image (6.0 Live)",
+      "site": "images.openbh.net",
+      "version": "6.0"
+    },
+    {
+      "developer": "ElieSat",
+      "name": "EGAMI Image (11.0 Live)",
+      "site": "image.egami-image.com",
+      "version": "11.0"
+    },
+    {
+      "developer": "ElieSat",
+      "name": "OpenSPA Image (Live)",
+      "site": "openspa.webhop.info",
+      "version": "8.5"
+    },
+    {
+      "developer": "ElieSat",
+      "name": "OpenViX Image (6.9 Live)",
+      "site": "www.openvix.co.uk",
+      "version": "6.9.007"
+    },
+    {
+      "developer": "ElieSat",
+      "name": "PurE2 Image (7.6 Live)",
+      "site": "www.pur-e2.club",
+      "version": "7.6"
+    },
+    {
+      "developer": "fairbird",
+      "name": "VTi Image (Vu+ Team 15.0.02)",
+      "site": "www.vuplus-support.org",
+      "version": "15.0.02"
+    },
+    {
+      "developer": "ElieSat",
+      "name": "OpenDroid Image (8.1.2 Live)",
+      "site": "opendroid.org",
+      "version": "8.1.2"
+    },
+    {
+      "developer": "ElieSat",
+      "name": "OpenHDF Image (7.5 Live)",
+      "site": "v73.hdfreaks.cc",
+      "version": "7.5"
+    },
+    {
+      "developer": "fairbird",
+      "name": "BlackHole / OpenBH Vu+ (Live)",
+      "site": "www.vuplus-community.net",
+      "version": "6.0 / 3.1.0"
+    },
+    {
+      "developer": "fairbird",
+      "name": "DreamOS / GP4.2 (Dreambox Official)",
+      "site": "dreamboxupdate.com",
+      "version": "OE2.5 / OE2.6"
+    },
+    {
+      "developer": "HD Satelit & PKTeam zukonMOD",
+      "name": "HDSatelit Image (0.7.8 Live)",
+      "site": "stb.hdsatelit.com",
+      "version": "0.7.8"
+    },
+    {
+      "developer": "HD Satelit & PKTeam zukonMOD",
+      "name": "Hyperion zukonMOD (PKTeam X.2 Live)",
+      "site": "zukon.pl",
+      "version": "X.2"
+    },
+    {
+      "developer": "HD Satelit & PKTeam zukonMOD",
+      "name": "Dream-Elite 7.1 / DEP (Dreambox Official Live)",
+      "site": "local mirror",
+      "version": "7.1-DEP"
+    },
+    {
+      "developer": "HD Satelit & PKTeam zukonMOD",
+      "name": "SatDreamGR 8 (OpenPLi-Core Official Live)",
+      "site": "local mirror",
+      "version": "8.0-Live"
+    },
+    {
+      "developer": "HD Satelit & PKTeam zukonMOD",
+      "name": "TeamBlue 7.6 (GigaBlue Official Live)",
+      "site": "local mirror",
+      "version": "7.6-Live"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-christmas--christmas__bootlogos-christmas-1.0.tar.gz",
+  "sha256": "573289b581ee02decaa1367ca00e64cfb17e4a44b187607cc49c6a3d7c15b28c",
+  "compatibility_status": "unverified"
+}

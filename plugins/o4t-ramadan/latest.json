@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-ramadan--ramadan__bootlogos-ramadan-1.0.tar.gz",
+  "sha256": "6a2bad0b6fd096caa92381964d9b1d5659e5bef36add38b27bc40689fe296796",
+  "compatibility_status": "unverified"
+}

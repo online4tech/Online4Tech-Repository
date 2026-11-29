@@ -1,0 +1,24 @@
+{
+  "id": "o4t-openatv-neutral",
+  "name": "O4T Openatv Neutral",
+  "description": "ملفات O4T Openatv Neutral — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-openatv-neutral--openatv-neutral__openatv.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "openatv.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-openatv-neutral--openatv-neutral__openatv.tar.gz",
+      "sha256": "0ecd35aca08e19da13d6f0a7a2069bc34247496362aaca2f1b87840797c622cf"
+    }
+  ]
+}

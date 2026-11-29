@@ -1,0 +1,24 @@
+{
+  "id": "o4t-youchie",
+  "name": "O4T Youchie",
+  "description": "ملفات O4T Youchie — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat / MOHAMED_OS / Levi45 / fairbird",
+  "source_repository": "https://gitlab.com/eliesat/softcams.git",
+  "source_commit": "66046cfea31144243714b4a6666931e001fc4453",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-youchie--youchie__oscam-11886-emu-803.ipk",
+  "package_format": "ipk",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "oscam-11886-emu-803.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-youchie--youchie__oscam-11886-emu-803.ipk",
+      "sha256": "5f2049516c845bed4ea5670a1c756a3d1e2bae6843526edbb004fadbdf1a17bf"
+    }
+  ]
+}

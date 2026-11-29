@@ -1,0 +1,69 @@
+{
+  "id": "o4t-bg",
+  "name": "O4T Bg",
+  "description": "ملفات O4T Bg — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-waves.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "bg-batman.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-batman.tar.gz",
+      "sha256": "e4c1d0e2db5b6e147176067f979789949b0762004b461048d98f273085e0ac87"
+    },
+    {
+      "filename": "bg-green-art.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-green-art.tar.gz",
+      "sha256": "30a579b698fff1efca9b6b5e5439012763f2355cd93848951877bdb2d0044694"
+    },
+    {
+      "filename": "bg-lion.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-lion.tar.gz",
+      "sha256": "b7889cc2bf5024acf6ff1e259eeaf9bd685de0e841ee7a2dc5c2c018888c8d1b"
+    },
+    {
+      "filename": "bg-maps.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-maps.tar.gz",
+      "sha256": "25382c851d7a02cabfd9a7116d5fc4aa654700d20fcc3605787800f230cf295b"
+    },
+    {
+      "filename": "bg-metal.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-metal.tar.gz",
+      "sha256": "b50663b5be1653bb72d7962a3b7bc3e045512c00684bdbccbe425673e5818c35"
+    },
+    {
+      "filename": "bg-orange-art.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-orange-art.tar.gz",
+      "sha256": "cb51329ea504528f4ab5556f20169766939806959d6674abc0b25a91061a51dc"
+    },
+    {
+      "filename": "bg-red-art.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-red-art.tar.gz",
+      "sha256": "e3b1cc65a0b6e51da8a3efda7b46ab79c749dfa3a3dd2eda7cafbdcb9eef4b7c"
+    },
+    {
+      "filename": "bg-ribbons.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-ribbons.tar.gz",
+      "sha256": "e6996b57fe1930e1055e49289d1171e10f897a209260ee7a70e6f247c3c0e6ea"
+    },
+    {
+      "filename": "bg-square.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-square.tar.gz",
+      "sha256": "2cb4733e4bf6f8d207b6709d863c88583b2e901020a9c833c1b650966c1fbe09"
+    },
+    {
+      "filename": "bg-waves.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-waves.tar.gz",
+      "sha256": "854983fa629f4a28bc462f66e34ca00e37ff01b110990dbcbd2c7b3cbb2f1523"
+    }
+  ]
+}

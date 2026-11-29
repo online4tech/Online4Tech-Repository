@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootlogokids--bootlogokids__bootlogokids-stony272.tar.gz",
+  "sha256": "35422a196c5945f7c69627ef1242ee06ba375a49bf1cffa6bd18eb2d5ba0d5ea",
+  "compatibility_status": "unverified"
+}

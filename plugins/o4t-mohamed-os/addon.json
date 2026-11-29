@@ -1,0 +1,89 @@
+{
+  "id": "o4t-mohamed-os",
+  "name": "O4T Mohamed Os",
+  "description": "ملفات O4T Mohamed Os — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat / MOHAMED_OS / Levi45 / fairbird",
+  "source_repository": "https://gitlab.com/eliesat/softcams.git",
+  "source_commit": "66046cfea31144243714b4a6666931e001fc4453",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__ultracam-oscam-11950-emu-r802.ipk",
+  "package_format": "ipk",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "gosatplus-2.0.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__gosatplus-2.0.ipk",
+      "sha256": "b6c7a5e0beee08a24f1c48928101eb23a25f30053f5a2ddbb4f4af049c517064"
+    },
+    {
+      "filename": "gosatplus-ncam-15.2-r0.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__gosatplus-ncam-15.2-r0.ipk",
+      "sha256": "760ce6053bd9b7502ccb53e0fb32a5d0ce36900ad33805177da59db707f44282"
+    },
+    {
+      "filename": "gosatplus-oscam-11950-emu-r802.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__gosatplus-oscam-11950-emu-r802.ipk",
+      "sha256": "6c5789a9fe1a121b0c463a1f029ec8822701a1bd631ce84c857ef8c87843f8c7"
+    },
+    {
+      "filename": "ncam-15.2-r0.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__ncam-15.2-r0.ipk",
+      "sha256": "15e32d83e2326d9c0adaec1a34f61e7104bb3f2895bfd74f5bab3aad5c998838"
+    },
+    {
+      "filename": "oscam-11950-emu-802.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__oscam-11950-emu-802.ipk",
+      "sha256": "42f3a79e4c13928772a8553abaf034bbc282d60d43cde88b7d9b0f86870c1f80"
+    },
+    {
+      "filename": "powercam-3.0.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__powercam-3.0.ipk",
+      "sha256": "e1506d3d62f2700788dfb0c54a306df234560d80d15814ee5afbb2fc5bcfd932"
+    },
+    {
+      "filename": "powercam-ncam-15.2-r0.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__powercam-ncam-15.2-r0.ipk",
+      "sha256": "f011fe0fd2245df89e4021a039f245c26e0031e8f0578197372c7c789530be8f"
+    },
+    {
+      "filename": "powercam-oscam-11950-emu-r802.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__powercam-oscam-11950-emu-r802.ipk",
+      "sha256": "9341f2784d72e92ba0166f9f16eb7570a371f104a0efc5a3ded925a42508230e"
+    },
+    {
+      "filename": "revcam.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__revcam-spider-x__revcam.tar.gz",
+      "sha256": "3bd5b64065b2fb87994e69c4f2c330da9935f07d81f489075d2ffbc3e4d7db53"
+    },
+    {
+      "filename": "supcam-ncam-15.2-r0.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__supcam-ncam-15.2-r0.ipk",
+      "sha256": "15c603870e819f6718c1ae73dd1adc7bd93e4253287200a04387d66b929df2e2"
+    },
+    {
+      "filename": "supcam-oscam-11950-emu-r802.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__supcam-oscam-11950-emu-r802.ipk",
+      "sha256": "b4dbcd85dc1a5173a52e2296246cfecb841695d05e835b121dffcd1c5f22e172"
+    },
+    {
+      "filename": "ultracam-1.0.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__ultracam-1.0.ipk",
+      "sha256": "849878af35beda2dd749bb25dc20d88328fb3d1346ef969fc2e253d45833d2c8"
+    },
+    {
+      "filename": "ultracam-ncam-15.2-r0.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__ultracam-ncam-15.2-r0.ipk",
+      "sha256": "e9da3cfcc88dad7ed7f09e4ae214aef3a31414a0da360ee95bd22ce334742a47"
+    },
+    {
+      "filename": "ultracam-oscam-11950-emu-r802.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__ultracam-oscam-11950-emu-r802.ipk",
+      "sha256": "455c920b6b1b6b91061fd6a067e534a14348b352df62150b29ff5e8d3d43fa86"
+    }
+  ]
+}

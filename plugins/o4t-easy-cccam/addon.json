@@ -1,0 +1,24 @@
+{
+  "id": "o4t-easy-cccam",
+  "name": "O4T Easy Cccam",
+  "description": "ملفات O4T Easy Cccam — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://github.com/emil237/plugins.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://github.com/emil237/plugins.git",
+  "source_commit": "f2824bfa37d285e09a0dee7f979c231f7d0a0967",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-easy-cccam--easy-cccam__easy-cccam.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "easy-cccam.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-easy-cccam--easy-cccam__easy-cccam.tar.gz",
+      "sha256": "320273ff6ef544d1fda0bdeaa51ca2615da48f174849f82790198b6229be5df6"
+    }
+  ]
+}

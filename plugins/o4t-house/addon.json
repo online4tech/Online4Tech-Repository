@@ -1,0 +1,24 @@
+{
+  "id": "o4t-house",
+  "name": "O4T House",
+  "description": "ملفات O4T House — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-house--house__bootlogos-house-1.0.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "bootlogos-house-1.0.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-house--house__bootlogos-house-1.0.tar.gz",
+      "sha256": "4f8bb7f4fcfffeea6bc6c1bab0f9a0d20e666ec04e8ae86513eb27d5aafc1873"
+    }
+  ]
+}

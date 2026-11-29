@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat / MOHAMED_OS / Levi45 / fairbird",
+  "source_repository": "https://gitlab.com/eliesat/softcams.git",
+  "source_commit": "66046cfea31144243714b4a6666931e001fc4453",
+  "package_format": "ipk",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-cccam--cccam__cccam-239-r6.ipk",
+  "sha256": "b0305b2022c01241d84bd02d6f7ae10c4dcdbf021d7f28583f75c25988df2569",
+  "compatibility_status": "unverified"
+}

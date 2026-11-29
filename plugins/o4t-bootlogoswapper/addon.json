@@ -1,0 +1,29 @@
+{
+  "id": "o4t-bootlogoswapper",
+  "name": "O4T Bootlogoswapper",
+  "description": "ملفات O4T Bootlogoswapper — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootlogoswapper--bootlogoswapper__bootlogos-eliesat-special-edition-1.0.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "bootlogo-swapper.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootlogoswapper--bootlogoswapper__bootlogo-swapper.tar.gz",
+      "sha256": "a15cd9ef100a0d062d7df687803029525de1907d5a96ec3361fe63081cdfc146"
+    },
+    {
+      "filename": "bootlogos-eliesat-special-edition-1.0.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootlogoswapper--bootlogoswapper__bootlogos-eliesat-special-edition-1.0.tar.gz",
+      "sha256": "7e78ecdf991d7fd0327d25738d699e71516bbd0edcc46195654b8c4ae0f508c4"
+    }
+  ]
+}

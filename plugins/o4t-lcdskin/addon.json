@@ -1,0 +1,84 @@
+{
+  "id": "o4t-lcdskin",
+  "name": "O4T Lcdskin",
+  "description": "ملفات O4T Lcdskin — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-9.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "lcdskin-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-1.tar.gz",
+      "sha256": "6d608a54b37fb6faa3003209cceb75ee129bc71c963396303a4ee2a6fef080f4"
+    },
+    {
+      "filename": "lcdskin-10.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-10.tar.gz",
+      "sha256": "4150e7e94e378601d7b406a94375f94ba57ebe9576b27e3d70bce6e2af32551c"
+    },
+    {
+      "filename": "lcdskin-11.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-11.tar.gz",
+      "sha256": "c4531eea6be766603653390a60399c3be8c2e1b93ce018a06502f87b41a6f661"
+    },
+    {
+      "filename": "lcdskin-12.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-12.tar.gz",
+      "sha256": "c6f9951b847bcd92b5dca3916ed3fd6b4b83bd9c04488c1ad69931df0cbe4987"
+    },
+    {
+      "filename": "lcdskin-13.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-13.tar.gz",
+      "sha256": "26a055c7be99b07210754f2d1e7549fcf59af1cfe290fd555ec4254779826389"
+    },
+    {
+      "filename": "lcdskin-2.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-2.tar.gz",
+      "sha256": "473de0eb61aba5f97d09eb153632522285ab724eec534fa0bc86e12524d73ffd"
+    },
+    {
+      "filename": "lcdskin-3.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-3.tar.gz",
+      "sha256": "0da4b74e195d20ac060f45ef59d7f3743bf05ccb5f224c6d5b81f11b05863d8e"
+    },
+    {
+      "filename": "lcdskin-4.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-4.tar.gz",
+      "sha256": "0ef3665ea01c07573f5e3e293d64bf1e5e081894c3fb55824915986f24e83ad5"
+    },
+    {
+      "filename": "lcdskin-5.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-5.tar.gz",
+      "sha256": "4f766a34dd9cbbffd65206cc4423270b4cf10da5be05193ba162815b71e53025"
+    },
+    {
+      "filename": "lcdskin-6.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-6.tar.gz",
+      "sha256": "160455bd9ae5db87d4c837cffdcf1a54f0e7e78ee4ecd949ad7677e33294d7aa"
+    },
+    {
+      "filename": "lcdskin-7.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-7.tar.gz",
+      "sha256": "be523dc217cac32e4475226dd9b3bdaa97d18524f077e04caf2fa70c5c36a3d1"
+    },
+    {
+      "filename": "lcdskin-8.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-8.tar.gz",
+      "sha256": "b25bcc822e0bb4a4bcafb9b9fa75dc622ada99110353b6dc1ff5ea1fec9ecdfb"
+    },
+    {
+      "filename": "lcdskin-9.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-9.tar.gz",
+      "sha256": "d0c7b4691190d99b4ee9e10c0eabf133cacff5253e9150bebe703ba6bdf9a0b7"
+    }
+  ]
+}

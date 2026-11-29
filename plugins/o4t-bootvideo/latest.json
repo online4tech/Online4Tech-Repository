@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootvideo--bootvideo__enigma2.tar.gz",
+  "sha256": "6716324e7af5ed23a8f7d9e76400ac6e58ee7e12114e730d2c3c70483a3c3b59",
+  "compatibility_status": "unverified"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "o4t-audi06",
+  "name": "O4T Audi06",
+  "description": "ملفات O4T Audi06 — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat / MOHAMED_OS / Levi45 / fairbird",
+  "source_repository": "https://gitlab.com/eliesat/softcams.git",
+  "source_commit": "66046cfea31144243714b4a6666931e001fc4453",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-audi06--audi06_19__oscam-11945-emu-802.ipk",
+  "package_format": "ipk",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "oscam-11.578-emu-r798.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-audi06--audi06_19__oscam-11.578-emu-r798.ipk",
+      "sha256": "6059669e03cbe80c82953db273995e93a67faf084b01661a6894df9ae4ff254e"
+    },
+    {
+      "filename": "oscam-11833-emu-802.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-audi06--audi06_19__oscam-11833-emu-802.ipk",
+      "sha256": "59613ce47c06d08d65e585e004c69dc85d7fab05ccb85c510648e4cdd4161530"
+    },
+    {
+      "filename": "oscam-11945-emu-802.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-audi06--audi06_19__oscam-11945-emu-802.ipk",
+      "sha256": "d13c5c83f0fc96eb2724a9143754305553836fb79b0bfcde443dba4fa38f44b4"
+    }
+  ]
+}

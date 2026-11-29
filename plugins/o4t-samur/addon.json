@@ -1,0 +1,24 @@
+{
+  "id": "o4t-samur",
+  "name": "O4T Samur",
+  "description": "ملفات O4T Samur — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat / MOHAMED_OS / Levi45 / fairbird",
+  "source_repository": "https://gitlab.com/eliesat/softcams.git",
+  "source_commit": "66046cfea31144243714b4a6666931e001fc4453",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-samur--samur__oscam-11838-emu-802.ipk",
+  "package_format": "ipk",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "oscam-11838-emu-802.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-samur--samur__oscam-11838-emu-802.ipk",
+      "sha256": "dad5d6d8215b2f0b0bcc065f5634bc2d23022c821d4cf1568a97348939d12036"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "o4t-euro2024",
+  "name": "O4T Euro2024",
+  "description": "ملفات O4T Euro2024 — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-euro2024--euro2024__bootlogos-euro2024.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "bootlogos-euro2024.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-euro2024--euro2024__bootlogos-euro2024.tar.gz",
+      "sha256": "5ccd954678df9cbdaa8548a26d6065e3574a7e415c8ee5365f898396f9e4da80"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "Emil Nabil",
+  "source_repository": "https://github.com/emilnabil/download-plugins.git",
+  "source_commit": "f8dba746597d22ffe3060c171d4677b7b7f3e022",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-enigma2readeradder--enigma2readeradder__enigma2readeradder.tar.gz",
+  "sha256": "5d9024a47ab29a3700bb927bebfc67d85675f927e2b1fb2b64400f55a5693833",
+  "compatibility_status": "unverified"
+}

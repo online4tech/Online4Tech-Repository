@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-servereaglesat--servereaglesat__servereaglesat.tar.gz",
+  "sha256": "282df8fa582597335b37f2c102fb4f78e13a54a7d9b697fc14534536c76fa786",
+  "compatibility_status": "unverified"
+}

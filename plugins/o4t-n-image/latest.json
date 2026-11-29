@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openatv-py3.tar.gz",
+  "sha256": "b23236acb4c0d7aa188e0c32d9d587175d7c10b08c74a3ed407dc3dc431983fd",
+  "compatibility_status": "unverified"
+}

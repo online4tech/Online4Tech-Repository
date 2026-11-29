@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi45-freeserver--levi45-freeserver__levi45-freeserver.tar.gz",
+  "sha256": "7c0e70b34be54fcb51c5565d7f40fcf73304af6884d5231e1d4da896fa596e40",
+  "compatibility_status": "unverified"
+}

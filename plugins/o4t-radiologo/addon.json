@@ -1,0 +1,79 @@
+{
+  "id": "o4t-radiologo",
+  "name": "O4T Radiologo",
+  "description": "ملفات O4T Radiologo — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-9.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "radiologo-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-1.tar.gz",
+      "sha256": "5d1f75b4a94988a857219a3e5a2467ef80596293cdb2eabf329961b0b23363f7"
+    },
+    {
+      "filename": "radiologo-10.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-10.tar.gz",
+      "sha256": "46eb3879aa9dad7c3641bde41041a10ad9096d00def5a125bfa11d5317f51c42"
+    },
+    {
+      "filename": "radiologo-11.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-11.tar.gz",
+      "sha256": "eb093c34b0ee733f3d436a6431be9162277b1a9e2efc60e0b2356f84b3e404d4"
+    },
+    {
+      "filename": "radiologo-12.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-12.tar.gz",
+      "sha256": "d0617d6a7a81f0915f2ab3096aecb5bf050d3e473de9597e9a3271f5450324fb"
+    },
+    {
+      "filename": "radiologo-2.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-2.tar.gz",
+      "sha256": "81570e6f1008878c8408fc23db1bf250ffc231de28d473e22b5ee19b1fa31a56"
+    },
+    {
+      "filename": "radiologo-3.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-3.tar.gz",
+      "sha256": "7c0cd5b22bc3027a8cc9f8621510f9b82140c8f6aed11ae1ac0db23acc758610"
+    },
+    {
+      "filename": "radiologo-4.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-4.tar.gz",
+      "sha256": "f600195f6ce1aa7833bc63591a68799ec7e8d6f1cbefd0eab6dab08b576157cd"
+    },
+    {
+      "filename": "radiologo-5.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-5.tar.gz",
+      "sha256": "9873cab00082f94843aeadde5889344cb26d4de6770a245233671aeafd8d225e"
+    },
+    {
+      "filename": "radiologo-6.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-6.tar.gz",
+      "sha256": "cb57c3e2e52e64700108430e8f666450386604b2b3ffd1087779cd2065983111"
+    },
+    {
+      "filename": "radiologo-7.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-7.tar.gz",
+      "sha256": "9bc70f8e4fd67749bcacad77ca7c6bde618c9bf09fb254bc32f4abde8f4c7712"
+    },
+    {
+      "filename": "radiologo-8.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-8.tar.gz",
+      "sha256": "7ec948b043ebb64ecf2aae126ffbf27eda1ec8a662957a02fb8e06c5e419172e"
+    },
+    {
+      "filename": "radiologo-9.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-9.tar.gz",
+      "sha256": "16220548ec2318c5df8f7a7a022a25d38ef5cd081bfebec0da9612aca2328f2c"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "o4t-astra-sm",
+  "name": "O4T Astra Sm",
+  "description": "ملفات O4T Astra Sm — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat / MOHAMED_OS / Levi45 / fairbird",
+  "source_repository": "https://gitlab.com/eliesat/softcams.git",
+  "source_commit": "66046cfea31144243714b4a6666931e001fc4453",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-astra-sm--astra-sm__astra-sm.ipk",
+  "package_format": "ipk",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "astra-sm-0.2.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-astra-sm--astra-sm__astra-sm-0.2.tar.gz",
+      "sha256": "d47579bb880a7468598ae2d668f20ca0f3b5f1cbffe1778af46674438e6cb87d"
+    },
+    {
+      "filename": "astra-sm.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-astra-sm--astra-sm__astra-sm.ipk",
+      "sha256": "04b3812a2afd1006fa499202b273c27c62cf1040dc7025f6d7291d3cee14188b"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-vu--vu-__bootlogos-vu--1.0.tar.gz",
+  "sha256": "88eb62ffb85715f2c0ecf561492892b9e8534d8746950c9991750d8561bc1db8",
+  "compatibility_status": "unverified"
+}

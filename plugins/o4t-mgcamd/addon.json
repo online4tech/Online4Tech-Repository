@@ -1,0 +1,24 @@
+{
+  "id": "o4t-mgcamd",
+  "name": "O4T Mgcamd",
+  "description": "ملفات O4T Mgcamd — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat / MOHAMED_OS / Levi45 / fairbird",
+  "source_repository": "https://gitlab.com/eliesat/softcams.git",
+  "source_commit": "66046cfea31144243714b4a6666931e001fc4453",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mgcamd--mgcamd__mgcamd1.46-1.0-r3.ipk",
+  "package_format": "ipk",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "mgcamd1.46-1.0-r3.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mgcamd--mgcamd__mgcamd1.46-1.0-r3.ipk",
+      "sha256": "68589659a064ef4a8ddb267ab922ef9d37f22ac039df95e6891c2b02b23c24e4"
+    }
+  ]
+}

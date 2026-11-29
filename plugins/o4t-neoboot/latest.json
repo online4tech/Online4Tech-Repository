@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-lea.tar.gz",
+  "sha256": "66918daa9439e8e974f6d2b1875e43492b6d3649b5da4b6d9db31586e959ace3",
+  "compatibility_status": "unverified"
+}

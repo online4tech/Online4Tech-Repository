@@ -1,0 +1,24 @@
+{
+  "id": "o4t-simple-zoom-panel",
+  "name": "O4T Simple Zoom Panel",
+  "description": "ملفات O4T Simple Zoom Panel — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-simple-zoom-panel--simple-zoom-panel__simple-zoom-panel.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "simple-zoom-panel.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-simple-zoom-panel--simple-zoom-panel__simple-zoom-panel.tar.gz",
+      "sha256": "59f277c4ae34825024f375bf8cec6004e47eb752a75b15b6276f05aa5ebd36fe"
+    }
+  ]
+}

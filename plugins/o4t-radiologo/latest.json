@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-9.tar.gz",
+  "sha256": "16220548ec2318c5df8f7a7a022a25d38ef5cd081bfebec0da9612aca2328f2c",
+  "compatibility_status": "unverified"
+}

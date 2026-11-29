@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-openpli-neutral--openpli-neutral__openpli.tar.gz",
+  "sha256": "9876b692e84f4e38190081fb01f6ddbcbf96500df3e219c1b51c9de57821a0c1",
+  "compatibility_status": "unverified"
+}

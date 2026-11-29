@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-egamiboot--egamiboot__egamiboot.tar.gz",
+  "sha256": "9292ad74d7453ca9cf30bbaa24ab73aaa8ffc0281d053f6e9366dd929d017eb3",
+  "compatibility_status": "unverified"
+}

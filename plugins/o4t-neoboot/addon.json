@@ -1,0 +1,89 @@
+{
+  "id": "o4t-neoboot",
+  "name": "O4T Neoboot",
+  "description": "ملفات O4T Neoboot — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-lea.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "neoboot-2.05.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-2.05.tar.gz",
+      "sha256": "3d664f433b10c880e6e01b7085728edd8dbe33aa3ac9fd7cda673c6ee7ec6199"
+    },
+    {
+      "filename": "neoboot-5.8.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-5.8.tar.gz",
+      "sha256": "4759d769a44b075f81001b605a75e5762b6994aafb5b3732be407e557761d0eb"
+    },
+    {
+      "filename": "neoboot-8.20.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-8.20.tar.gz",
+      "sha256": "cf20f0774adbc62daf5454a767fa1bfa2af3a0399fa12784f0924d3b1f8e65e0"
+    },
+    {
+      "filename": "neoboot-9.11.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.11.tar.gz",
+      "sha256": "113681b31bad492d90c45eac6639cea6217fbddb5820458a5a002c0989a9e7b2"
+    },
+    {
+      "filename": "neoboot-9.32.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.32.tar.gz",
+      "sha256": "3e30e0c4d7b7d0cd3be269c5d875575fcd907aafd958e940779876f97b98eedb"
+    },
+    {
+      "filename": "neoboot-9.36.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.36.tar.gz",
+      "sha256": "9eb75ccdd3e3676bf8daacdd8f925d08adf8d7020a4811f16ec1331d57bb7631"
+    },
+    {
+      "filename": "neoboot-9.54.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.54.tar.gz",
+      "sha256": "ce6692aeaab409514dd197813647b0b5dd9874bb117435fbad9ef3ed09ae019f"
+    },
+    {
+      "filename": "neoboot-9.58-r3.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.58-r3.tar.gz",
+      "sha256": "4d0da2ec846325ff1a9db26c1643b094228fbd80d18c6ec80b94813021be2576"
+    },
+    {
+      "filename": "neoboot-9.60.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.60.tar.gz",
+      "sha256": "7dec5e91794adbc4f6a9d9eff282f3e2a8c96148dddefd383b295325530b167c"
+    },
+    {
+      "filename": "neoboot-9.62.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.62.tar.gz",
+      "sha256": "672d1bdf481592e16a432a23291652213133848d251228fdd3c1460debe2c1c3"
+    },
+    {
+      "filename": "neoboot-9.65.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.65.tar.gz",
+      "sha256": "4af3aa370a3f59584696c693a151bc9b8c4e3dfe80044bec5971cb8efc8ee79b"
+    },
+    {
+      "filename": "neoboot-duo4k.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-duo4k.tar.gz",
+      "sha256": "a3173c1d770f1fd5b143e4d155974c6d48a1331f929a7497a74e4d183d07282a"
+    },
+    {
+      "filename": "neoboot-e2turk.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-e2turk.tar.gz",
+      "sha256": "3ead7c15f019c208702fa00fce828d1aac440588782b084119a5655ef0dea2d1"
+    },
+    {
+      "filename": "neoboot-lea.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-lea.tar.gz",
+      "sha256": "66918daa9439e8e974f6d2b1875e43492b6d3649b5da4b6d9db31586e959ace3"
+    }
+  ]
+}

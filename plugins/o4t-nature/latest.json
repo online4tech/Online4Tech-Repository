@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-nature--nature__bootlogos-nature-1.0.tar.gz",
+  "sha256": "1b6912487ec824ca8709c78df0c5d33867511883fa1cc406c22ad2687b1728dc",
+  "compatibility_status": "unverified"
+}

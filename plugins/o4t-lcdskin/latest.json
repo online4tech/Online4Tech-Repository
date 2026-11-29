@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-9.tar.gz",
+  "sha256": "d0c7b4691190d99b4ee9e10c0eabf133cacff5253e9150bebe703ba6bdf9a0b7",
+  "compatibility_status": "unverified"
+}

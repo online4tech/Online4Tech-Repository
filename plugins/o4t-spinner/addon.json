@@ -1,0 +1,104 @@
+{
+  "id": "o4t-spinner",
+  "name": "O4T Spinner",
+  "description": "ملفات O4T Spinner — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__openatv-original.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "openatv-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__openatv-1.tar.gz",
+      "sha256": "449b9fdb25b85049efcd0203b1e93714e246fa72a5430b57fbd8e70baf2e6410"
+    },
+    {
+      "filename": "openatv-2.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__openatv-2.tar.gz",
+      "sha256": "5095f622a6a6ed1d49011a836321995d8d19384192d10e540f1a544151a1d2cc"
+    },
+    {
+      "filename": "openatv-3.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__openatv-3.tar.gz",
+      "sha256": "c279ad86cfe4742ea5e771603c45bd61403a484fdf268847d89f568829a1e3d2"
+    },
+    {
+      "filename": "openatv-original.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__openatv-original.tar.gz",
+      "sha256": "e4d62a5391610cbc772476c3b4725d845b9e17ff2579ce8939a4f0ae5833618f"
+    },
+    {
+      "filename": "spinner-barcelona-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-barcelona-1.tar.gz",
+      "sha256": "b8197bfbdf8365d5049b4e84a16e0cb8b9ec708bf8e0421e15a2d8c34fb77715"
+    },
+    {
+      "filename": "spinner-bayern-munich-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-bayern-munich-1.tar.gz",
+      "sha256": "4c833ba55f09c24cc04808f2958d87f33d24235cf4ef486cdba84d8e3eacfce3"
+    },
+    {
+      "filename": "spinner-chelsea-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-chelsea-1.tar.gz",
+      "sha256": "593128bed707903709e7d37482027da09d17d4cce3e95b83717a886138860602"
+    },
+    {
+      "filename": "spinner-clock-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-clock-1.tar.gz",
+      "sha256": "16765703e3db2104204f0410dd5c5477c22c3087f4ec065af34361ce9566780f"
+    },
+    {
+      "filename": "spinner-clock-2.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-clock-2.tar.gz",
+      "sha256": "11803483f2a90fe4a40fd9288018f442f59fd21f9a0fbc4de11793fe953ce7c5"
+    },
+    {
+      "filename": "spinner-dortmund-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-dortmund-1.tar.gz",
+      "sha256": "944b5c63b7d0e14b2e67c51257a7d78bbf1ba3bb4f4f1bf21dfd656841369e92"
+    },
+    {
+      "filename": "spinner-hdglass17-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-hdglass17-1.tar.gz",
+      "sha256": "76475cae8998b913fb7609c689ea278e02c3120c528dd73cec09717bfe678e38"
+    },
+    {
+      "filename": "spinner-liverpool-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-liverpool-1.tar.gz",
+      "sha256": "9bf5792ab099600f0a573722e770eb22122ad24539bfa5d3148ec70f1cfbc0b1"
+    },
+    {
+      "filename": "spinner-loading-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-loading-1.tar.gz",
+      "sha256": "cafd6f9b0172268edbfe91c5c7b9f81e7868d25dc611f9e190320e717c68065a"
+    },
+    {
+      "filename": "spinner-loading-2.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-loading-2.tar.gz",
+      "sha256": "5ab57855496de3d8be3240e917bbc866801499d165d5b1c434feaeefb5dadbc9"
+    },
+    {
+      "filename": "spinner-manutd-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-manutd-1.tar.gz",
+      "sha256": "91649b62d3d9612dfcfa114748f6b09f08baac2a66683ccee7c49a7eec314824"
+    },
+    {
+      "filename": "spinner-pingu-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-pingu-1.tar.gz",
+      "sha256": "95958765783540794f5a7b824b9808cc80495eeeecd8de6e7fce1d41e33a6669"
+    },
+    {
+      "filename": "spinner-realmadrid-1.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-realmadrid-1.tar.gz",
+      "sha256": "4995ab42458f98ca2e78b18bb00f50684bddee53875d243aa7b191b565597017"
+    }
+  ]
+}

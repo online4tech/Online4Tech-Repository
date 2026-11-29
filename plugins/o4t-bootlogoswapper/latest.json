@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootlogoswapper--bootlogoswapper__bootlogos-eliesat-special-edition-1.0.tar.gz",
+  "sha256": "7e78ecdf991d7fd0327d25738d699e71516bbd0edcc46195654b8c4ae0f508c4",
+  "compatibility_status": "unverified"
+}

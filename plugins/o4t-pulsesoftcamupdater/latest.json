@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-pulsesoftcamupdater--pulsesoftcamupdater__pulsesoftcamupdater.tar.gz",
+  "sha256": "052401a0f8060165d18e870db7fee8929c95a35289559aa2ee628d3d291dcefc",
+  "compatibility_status": "unverified"
+}

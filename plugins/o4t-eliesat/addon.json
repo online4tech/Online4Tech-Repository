@@ -1,0 +1,24 @@
+{
+  "id": "o4t-eliesat",
+  "name": "O4T Eliesat",
+  "description": "ملفات O4T Eliesat — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-eliesat--eliesat__bootlogos-eliesat-special-edition-1.0.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "bootlogos-eliesat-special-edition-1.0.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-eliesat--eliesat__bootlogos-eliesat-special-edition-1.0.tar.gz",
+      "sha256": "7e78ecdf991d7fd0327d25738d699e71516bbd0edcc46195654b8c4ae0f508c4"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "o4t-levi",
+  "name": "O4T Levi",
+  "description": "ملفات O4T Levi — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat / MOHAMED_OS / Levi45 / fairbird",
+  "source_repository": "https://gitlab.com/eliesat/softcams.git",
+  "source_commit": "66046cfea31144243714b4a6666931e001fc4453",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__oscam-11950-emu-803.ipk",
+  "package_format": "ipk",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "enigma2-plugin-softcams-cccam-levi45_232_all.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__enigma2-plugin-softcams-cccam-levi45_232_all.ipk",
+      "sha256": "8961507f6a6fd30ce7340760526b46d842ecda3fd8babb226c680afc0f5eb602"
+    },
+    {
+      "filename": "enigma2-softcams-oscam-all-images_11939-emu-802-arm+mips_all.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__enigma2-softcams-oscam-all-images_11939-emu-802-arm-mips_all.ipk",
+      "sha256": "e1c734b083bfb57069d1aca16516bfde73417661823c111765d80a73d50c7f57"
+    },
+    {
+      "filename": "oscam-11815-emu-802.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__oscam-11815-emu-802.ipk",
+      "sha256": "93e63b565fd580f5ad6604c77cebd7a91fc2afef8c690978ff5d269afe2feec4"
+    },
+    {
+      "filename": "oscam-11827-emu-802.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__oscam-11827-emu-802.ipk",
+      "sha256": "3bf0fabc0f55bd934f458ced9478535f0e942b406e87a74662b5d3c1ccfbf75a"
+    },
+    {
+      "filename": "oscam-11887-emu-803.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__oscam-11887-emu-803.ipk",
+      "sha256": "09daf3b2682d58d56505b3af86635b02f654a62a3f2e9b67f91b1651a4970691"
+    },
+    {
+      "filename": "oscam-11950-emu-803.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__oscam-11950-emu-803.ipk",
+      "sha256": "e7a859dc77eaaa09a684e7e6d17e8ade7adf7a4b341cd6c87114bb5e500a9b2a"
+    }
+  ]
+}

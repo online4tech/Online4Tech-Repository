@@ -1,0 +1,34 @@
+{
+  "id": "o4t-openmultiboot",
+  "name": "O4T Openmultiboot",
+  "description": "ملفات O4T Openmultiboot — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/extensions.git",
+  "source_commit": "a5aac9c7d07d29c3436def7df728e623e2f8ad73",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-openmultiboot--openmultiboot__py3__openmultiboot.tar.gz",
+  "package_format": "tar.gz",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "openmultiboot-2.6.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-openmultiboot--openmultiboot__openmultiboot-2.6.tar.gz",
+      "sha256": "6da637c3a993fdb20286ac64c87eb3ac802e82ffec316e78695729f43d7459d8"
+    },
+    {
+      "filename": "openmultiboot.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-openmultiboot--openmultiboot__py2__openmultiboot.tar.gz",
+      "sha256": "b501e672a11c88bcac8c776d14b7e30c970c2e17363d5ded0d15001a4ede7729"
+    },
+    {
+      "filename": "openmultiboot.tar.gz",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-openmultiboot--openmultiboot__py3__openmultiboot.tar.gz",
+      "sha256": "d8dd1b814979b4737a8bae25ccdd44fceb5b38abeb55eec4949a05fcd510af66"
+    }
+  ]
+}

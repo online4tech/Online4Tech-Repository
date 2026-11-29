@@ -1,0 +1,74 @@
+{
+  "id": "o4t-kite888",
+  "name": "O4T Kite888",
+  "description": "ملفات O4T Kite888 — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+  "version": "2026-11-29",
+  "status": "published",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat / MOHAMED_OS / Levi45 / fairbird",
+  "source_repository": "https://gitlab.com/eliesat/softcams.git",
+  "source_commit": "66046cfea31144243714b4a6666931e001fc4453",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11886.ipk",
+  "package_format": "ipk",
+  "icon": "",
+  "screenshots": [],
+  "supported_models": [],
+  "compatibility_status": "unverified",
+  "available_packages": [
+    {
+      "filename": "oscamicamall-v20.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamall-v20.ipk",
+      "sha256": "4656d8bb0b65e2d8f3332a492c27e7531e8ad5c8863e1088ac322207e768c338"
+    },
+    {
+      "filename": "oscamicamall-v9.2.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamall-v9.2.ipk",
+      "sha256": "3f95021e268196f2235a24cdb9c94d0ba92349c8e0833fe5a7284b26b18a1128"
+    },
+    {
+      "filename": "oscamicamnew-11777.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11777.ipk",
+      "sha256": "dae2a8a45586ad24da726e428976af0daca69da355bfafb4eb97955d4fc27bcc"
+    },
+    {
+      "filename": "oscamicamnew-11805.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11805.ipk",
+      "sha256": "cfd6feb067dcc8dd69e8112058d0cfb63a4631d3765a788dcdd93e34a348a951"
+    },
+    {
+      "filename": "oscamicamnew-11812.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11812.ipk",
+      "sha256": "75e48aac3294a3b27528e1a467c0cf45842a8f7705284a77a26632e5fd27c044"
+    },
+    {
+      "filename": "oscamicamnew-11823.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11823.ipk",
+      "sha256": "1a1110d12701e115000010994a284d0a12c29cbb5b771d86a43ead430cb71b02"
+    },
+    {
+      "filename": "oscamicamnew-11836.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11836.ipk",
+      "sha256": "6d2bceea589b753a48084789e4e9219b4f60485633c47a86e4ce6018ad6b8c62"
+    },
+    {
+      "filename": "oscamicamnew-11838.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11838.ipk",
+      "sha256": "2f529bdc812c2b9879dcc7f245e7b8bd5f26fc17c3d3927f9a994d19582276fb"
+    },
+    {
+      "filename": "oscamicamnew-11863.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11863.ipk",
+      "sha256": "53761ee2cd2b64ce6ff4849058cec865f64650fc4a92e871fba6a9b64ce397b4"
+    },
+    {
+      "filename": "oscamicamnew-11868.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11868.ipk",
+      "sha256": "2f05138d4875c8ac0920c49d436f89e7eec5d6c97fa2204f62bc9acdbfb9f8fd"
+    },
+    {
+      "filename": "oscamicamnew-11886.ipk",
+      "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11886.ipk",
+      "sha256": "e2d5a7c8d259864aa603f93a498d1a7200ff57ecec87b088977e8eed74a6776b"
+    }
+  ]
+}

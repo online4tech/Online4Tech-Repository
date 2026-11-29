@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat / MOHAMED_OS / Levi45 / fairbird",
+  "source_repository": "https://gitlab.com/eliesat/softcams.git",
+  "source_commit": "66046cfea31144243714b4a6666931e001fc4453",
+  "package_format": "ipk",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__ultracam-oscam-11950-emu-r802.ipk",
+  "sha256": "455c920b6b1b6b91061fd6a067e534a14348b352df62150b29ff5e8d3d43fa86",
+  "compatibility_status": "unverified"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "published",
+  "version": "2026-11-29",
+  "hosted_by": "Online4Tech",
+  "developer": "ElieSat",
+  "source_repository": "https://gitlab.com/eliesat/display.git",
+  "source_commit": "dd9a472823d8d64492e888a2f50b9b80c2408a91",
+  "package_format": "tar.gz",
+  "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-eliesat-display--bootlogo-swapper.tar.gz",
+  "sha256": "a15cd9ef100a0d062d7df687803029525de1907d5a96ec3361fe63081cdfc146",
+  "compatibility_status": "unverified"
+}

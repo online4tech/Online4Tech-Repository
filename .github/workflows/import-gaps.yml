@@ -1,0 +1,31 @@
+name: Online4Tech Gaps Import
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [gaps-import-start.flag]
+permissions:
+  contents: write
+jobs:
+  import-gaps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --quiet requests
+      - name: Import gap categories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/catalog/import_gaps.py
+      - name: Rebuild upload indexes
+        run: python tools/catalog/build_upload_indexes.py
+      - name: Commit catalog metadata
+        run: |
+          git config user.name "online4tech"
+          git config user.email "online4tech@users.noreply.github.com"
+          git add -f plugins assets e2store-gaps catalog/e2store-gaps-import.json catalog/images-links.json
+          git diff --cached --quiet || git commit -m "Import gap categories (multiboot, bootlogos, images, softcams) from E2Store sources"
+          git push

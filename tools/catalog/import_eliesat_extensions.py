@@ -125,19 +125,24 @@ def upload_asset(release,src,name,existing):
 
 def copy_scripts():
     # Inert copy only: scripts are stored as plain text and NEVER executed.
+    # Keep the path below the top-level folder, so versioned copies such as
+    # ipaudiopro/1.2/ipaudiopro.sh and ipaudiopro/1.5/ipaudiopro.sh land in
+    # different files instead of colliding on one name.
     copied=[]
     for p in sorted(SRC.rglob("*.sh")):
         if not p.is_file() or not is_source_file(p): continue
-        parts=p.relative_to(SRC).parts
+        rel=p.relative_to(SRC)
+        parts=rel.parts
         folder=parts[0] if len(parts)>=2 else "root"
-        dest=ROOT/"eliesat"/"scripts"/folder/p.name
+        subpath=rel.relative_to(folder) if len(parts)>=2 else rel
+        dest=ROOT/"eliesat"/"scripts"/folder/subpath
         dest.parent.mkdir(parents=True,exist_ok=True)
         if dest.exists():
             if hashlib.sha256(dest.read_bytes()).digest()!=hashlib.sha256(p.read_bytes()).digest():
                 raise RuntimeError(f"Refusing to overwrite existing script: {dest.relative_to(ROOT)}")
             continue
         shutil.copy2(p,dest)
-        copied.append({"addon_id":"eliesat-"+slug(folder),"source_path":p.relative_to(SRC).as_posix(),"target_path":dest.relative_to(ROOT).as_posix(),"size_bytes":p.stat().st_size})
+        copied.append({"addon_id":"eliesat-"+slug(folder),"source_path":rel.as_posix(),"target_path":dest.relative_to(ROOT).as_posix(),"size_bytes":p.stat().st_size})
     return copied
 
 def copy_artwork():

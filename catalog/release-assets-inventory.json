@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-03",
   "target_repository": "online4tech/Online4Tech-Repository",
   "purpose": "Release asset inventory. Preserve original release URLs, tags, names, versions, file sizes, and author attribution when mirroring.",
   "policy": {
@@ -20,6 +20,11 @@
       "releases": 13,
       "assets": 26,
       "bytes": 117016666
+    },
+    "KhaledAli65/books": {
+      "releases": 3,
+      "assets": 11,
+      "bytes": 3091418764
     }
   },
   "category_totals": {
@@ -40,8 +45,8 @@
       "bytes": 368828932
     },
     "receiver_backups": {
-      "assets": 120,
-      "bytes": 31325722550
+      "assets": 131,
+      "bytes": 34417141314
     },
     "scripts": {
       "assets": 202,
@@ -9425,6 +9430,141 @@
           "digest": "sha256:c94fad0d18e7549c4013e119e893e58862eaf0a6af1ebb3c995e5c616114f418",
           "updated_at": "2026-11-14T15:34:39Z",
           "category": "bridge_tools"
+        }
+      ]
+    },
+    {
+      "repo": "KhaledAli65/books",
+      "tag": "Vuuno4kse",
+      "name": "Vuuno4kse",
+      "created_at": "2026-03-26T11:11:35Z",
+      "published_at": "2026-03-26T11:11:35Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
+      "assets": [
+        {
+          "name": "01_egami-11.0-r23-vuuno4kse-03122026.zip",
+          "size_bytes": 285765393,
+          "content_type": "application/zip",
+          "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/01_egami-11.0-r23-vuuno4kse-03122026.zip",
+          "digest": "sha256:810748184a16f86e772803d36aabdf6be1703124eb885d695c2004f6009cd856",
+          "updated_at": "2026-12-03T00:00:00Z",
+          "category": "receiver_backups"
+        },
+        {
+          "name": "02_openbh-6.0.005-vuuno4kse-03122026.zip",
+          "size_bytes": 235396611,
+          "content_type": "application/zip",
+          "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/02_openbh-6.0.005-vuuno4kse-03122026.zip",
+          "digest": "sha256:a364634b80193c6ffe53d97bb797d967e8ade5ee33ed8fd29c8e91a897efcae7",
+          "updated_at": "2026-12-03T00:00:00Z",
+          "category": "receiver_backups"
+        },
+        {
+          "name": "03_PurE2-7.6-vuuno4kse_03122026.zip",
+          "size_bytes": 306250553,
+          "content_type": "application/zip",
+          "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/03_PurE2-7.6-vuuno4kse_03122026.zip",
+          "digest": "sha256:5c4c05601a64812ed5dc5592f5a7af6c2fd0d22c5325110779f6c98d3e825f13",
+          "updated_at": "2026-12-03T00:00:00Z",
+          "category": "receiver_backups"
+        },
+        {
+          "name": "04_openatv-8.0.1-vuuno4kse-27112026.zip",
+          "size_bytes": 316083865,
+          "content_type": "application/zip",
+          "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/04_openatv-8.0.1-vuuno4kse-27112026.zip",
+          "digest": "sha256:5a1805aa6ef1d4dc3e377bdf5ea2af7ecf704895297f60ab9baef7864279a85e",
+          "updated_at": "2026-12-03T00:00:00Z",
+          "category": "receiver_backups"
+        },
+        {
+          "name": "05_openvix-6.9.007-vuuno4kse_27112026.zip",
+          "size_bytes": 257559289,
+          "content_type": "application/zip",
+          "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/05_openvix-6.9.007-vuuno4kse_27112026.zip",
+          "digest": "sha256:43f9149e2286dee9859759dfe48bfbfdc2a7b39bca482b0c932a89d3db1b4691",
+          "updated_at": "2026-12-03T00:00:00Z",
+          "category": "receiver_backups"
+        }
+      ]
+    },
+    {
+      "repo": "KhaledAli65/books",
+      "tag": "Vuultimo4k",
+      "name": "Vuultimo4k",
+      "created_at": "2026-03-29T05:49:43Z",
+      "published_at": "2026-03-29T05:49:43Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/KhaledAli65/books/releases/tag/Vuultimo4k",
+      "assets": [
+        {
+          "name": "egami-11.0-r23-vuultimo4k-03122026.zip",
+          "size_bytes": 297502463,
+          "content_type": "application/zip",
+          "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuultimo4k/egami-11.0-r23-vuultimo4k-03122026.zip",
+          "digest": "sha256:400e609f3aebede1a2585f077d615d105233bfa0537873643f4631a2bbd9fcb7",
+          "updated_at": "2026-12-03T00:00:00Z",
+          "category": "receiver_backups"
+        }
+      ]
+    },
+    {
+      "repo": "KhaledAli65/books",
+      "tag": "Vuduo4kse",
+      "name": "Vuduo4kse",
+      "created_at": "2026-03-26T05:46:43Z",
+      "published_at": "2026-03-26T05:46:43Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse",
+      "assets": [
+        {
+          "name": "01_openatv-8.0.1-vuduo4kse-02122026.zip",
+          "size_bytes": 297665775,
+          "content_type": "application/zip",
+          "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/01_openatv-8.0.1-vuduo4kse-02122026.zip",
+          "digest": "sha256:357db7858406e81af0a13d3ef46792e996718b821281bce508a74e9b9a157be2",
+          "updated_at": "2026-12-03T00:00:00Z",
+          "category": "receiver_backups"
+        },
+        {
+          "name": "02_egami-11.0-r23-vuduo4kse-02122026.zip",
+          "size_bytes": 290455231,
+          "content_type": "application/zip",
+          "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/02_egami-11.0-r23-vuduo4kse-02122026.zip",
+          "digest": "sha256:4032294210a9e1452597457df99cc7a6fe4a55121e410ec7def9bd888aad4d64",
+          "updated_at": "2026-12-03T00:00:00Z",
+          "category": "receiver_backups"
+        },
+        {
+          "name": "03_openbh-6.0.005-vuduo4kse-02122026.zip",
+          "size_bytes": 242876694,
+          "content_type": "application/zip",
+          "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/03_openbh-6.0.005-vuduo4kse-02122026.zip",
+          "digest": "sha256:e6a040720979bb30bb88097f144c988ebc8e221fb3021cede208f5433ed70910",
+          "updated_at": "2026-12-03T00:00:00Z",
+          "category": "receiver_backups"
+        },
+        {
+          "name": "04_openvix-6.9.007-vuduo4kse_02122026.zip",
+          "size_bytes": 251154337,
+          "content_type": "application/zip",
+          "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/04_openvix-6.9.007-vuduo4kse_02122026.zip",
+          "digest": "sha256:a418a7bd3300288dad84ec7494bc55d4fe12ac8f74fe7f3dd293f93852da1cd4",
+          "updated_at": "2026-12-03T00:00:00Z",
+          "category": "receiver_backups"
+        },
+        {
+          "name": "05_PurE2-7.6-vuduo4kse_02122026.zip",
+          "size_bytes": 310708553,
+          "content_type": "application/zip",
+          "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/05_PurE2-7.6-vuduo4kse_02122026.zip",
+          "digest": "sha256:13147767aa07db3e7070e4552f9a09476d81f110937fd06930bb61f4530266a6",
+          "updated_at": "2026-12-03T00:00:00Z",
+          "category": "receiver_backups"
         }
       ]
     }

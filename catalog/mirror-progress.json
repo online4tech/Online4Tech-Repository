@@ -1,8 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-24T12:27:49.692196+00:00",
-  "completed_count": 911,
+  "updated_at": "2026-12-03T20:20:55.055908+00:00",
+  "completed_count": 917,
   "completed_keys": [
+    "KhaledAli65/books|Vuduo4kse|02_egami-11.0-r23-vuduo4kse-02122026.zip",
+    "KhaledAli65/books|Vuduo4kse|03_openbh-6.0.005-vuduo4kse-02122026.zip",
+    "KhaledAli65/books|Vuduo4kse|04_openvix-6.9.007-vuduo4kse_02122026.zip",
+    "KhaledAli65/books|Vuuno4kse|01_egami-11.0-r23-vuuno4kse-03122026.zip",
+    "KhaledAli65/books|Vuuno4kse|02_openbh-6.0.005-vuuno4kse-03122026.zip",
+    "KhaledAli65/books|Vuuno4kse|05_openvix-6.9.007-vuuno4kse_27112026.zip",
     "online4tech/Smart-Manager|bridge-10|Online4Tech-Bridge-Windows.zip",
     "online4tech/Smart-Manager|bridge-10|SHA256SUMS.txt",
     "online4tech/Smart-Manager|bridge-11|Online4Tech-Bridge-Windows.zip",

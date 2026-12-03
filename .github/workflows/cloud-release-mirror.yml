@@ -56,6 +56,8 @@ jobs:
         run: |
           if [ -f cloud-mirror-stop.flag ]; then
             python tools/release-mirror/cloud_mirror.py --dry-run --category all
+          elif [ "${{ github.event_name }}" = "push" ] && [ -f cloud-mirror-start.flag ]; then
+            python tools/release-mirror/cloud_mirror.py --category receiver_backups
           elif [ "${{ github.event_name }}" = "push" ]; then
             python tools/release-mirror/cloud_mirror.py --category all
           elif [ "${{ inputs.dry_run }}" = "true" ]; then

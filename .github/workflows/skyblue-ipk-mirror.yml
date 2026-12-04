@@ -1,0 +1,143 @@
+name: Mirror Authorized SkyBlue IPKs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: skyblue-ipk-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download and validate authorized packages
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          python - <<'PY'
+          import json, hashlib, urllib.request, tarfile, io, re
+          from pathlib import Path
+          catalog_path = Path("catalog/addons/plugins.json")
+          catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+          items = [x for x in catalog.get("items", []) if x.get("source_host") == "updates.skyblue1.us" and x.get("source_url")]
+          if not items:
+              raise SystemExit("No SkyBlue source entries found")
+          manifest = []
+          for item in items:
+              pid = re.sub(r"[^a-zA-Z0-9._-]", "-", item["id"])
+              url = item["source_url"]
+              req = urllib.request.Request(url, headers={"User-Agent": "Online4Tech-Authorized-Mirror/1.0"})
+              with urllib.request.urlopen(req, timeout=60) as response:
+                  data = response.read(2 * 1024 * 1024 * 1024 + 1)
+                  status = response.status
+              if status != 200 or len(data) > 2 * 1024 * 1024 * 1024:
+                  raise ValueError(f"{pid}: HTTP status/size invalid")
+              if not data.startswith(b"!<arch>\\n"):
+                  raise ValueError(f"{pid}: not a valid ar/IPK archive")
+              pos, members = 8, []
+              while pos + 60 <= len(data):
+                  h = data[pos:pos+60]
+                  if h[58:60] != b"`\\n":
+                      raise ValueError(f"{pid}: invalid ar member header")
+                  name = h[:16].decode("ascii", "replace").strip().rstrip("/")
+                  size = int(h[48:58].decode("ascii").strip())
+                  start, end = pos + 60, pos + 60 + size
+                  if end > len(data):
+                      raise ValueError(f"{pid}: truncated archive")
+                  members.append((name, data[start:end]))
+                  pos = end + (size % 2)
+              if not any(n.startswith("control.tar") for n, _ in members):
+                  raise ValueError(f"{pid}: control.tar missing")
+              control = next(b for n, b in members if n.startswith("control.tar"))
+              metadata = {}
+              with tarfile.open(fileobj=io.BytesIO(control), mode="r:*") as tf:
+                  member = next((m for m in tf.getmembers() if m.name.lstrip("./") == "control"), None)
+                  if member:
+                      for line in tf.extractfile(member).read().decode("utf-8", "replace").splitlines():
+                          if ": " in line and not line.startswith(" "):
+                              k, v = line.split(": ", 1); metadata[k] = v
+              expected = str(item.get("latest_version", ""))
+              actual = metadata.get("Version", "")
+              if actual and expected and actual != expected:
+                  raise ValueError(f"{pid}: catalog version {expected} != package version {actual}")
+              original = url.rsplit("/", 1)[-1]
+              filename = f"{pid}--{original}"
+              Path("dist", filename).write_bytes(data)
+              manifest.append({
+                  "id": item["id"], "filename": filename, "source_url": url,
+                  "size_bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+                  "package": metadata.get("Package"), "version": actual or expected,
+                  "architecture": metadata.get("Architecture"), "license": metadata.get("License"),
+                  "depends": metadata.get("Depends")
+              })
+              print(f"VALID {pid}: {len(data)} bytes sha256={manifest[-1]['sha256']}")
+          Path("dist/skyblue-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          print(f"Validated {len(manifest)} SkyBlue packages")
+          PY
+
+      - name: Publish authorized packages as a GitHub Release
+        id: release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          TAG="skyblue-ipk-${GITHUB_RUN_ID}"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          gh release create "$TAG" dist/*.ipk dist/skyblue-manifest.json \
+            --title "Online4Tech SkyBlue IPK Mirror ${GITHUB_RUN_NUMBER}" \
+            --notes "Cloud-mirrored SkyBlue IPK packages with distributor authorization. Original source URLs and SHA-256 hashes are recorded in skyblue-manifest.json. Compatibility remains unverified until tested on receiver hardware."
+
+      - name: Update repository catalog with release download URLs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("catalog/addons/plugins.json")
+          data = json.loads(p.read_text(encoding="utf-8"))
+          manifest = json.loads(Path("dist/skyblue-manifest.json").read_text(encoding="utf-8"))
+          by_id = {x["id"]: x for x in manifest}
+          tag = __import__("os").environ["RELEASE_TAG"]
+          base = f"https://github.com/online4tech/Online4Tech-Repository/releases/download/{tag}"
+          for item in data["items"]:
+              if item.get("id") not in by_id:
+                  continue
+              m = by_id[item["id"]]
+              url = f"{base}/{m['filename']}"
+              item["package_url"] = url
+              item["available_packages"] = [{
+                  "filename": m["filename"], "download_url": url, "sha256": m["sha256"]
+              }]
+              item["latest_manifest"] = f"{base}/skyblue-manifest.json"
+              item["compatibility_status"] = "unverified"
+              item["compatibility_note"] = "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد."
+              item["status"] = "published"
+          p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog/addons/plugins.json
+          git commit -m "Publish authorized SkyBlue IPK package URLs"
+          git push
+
+      - name: Upload package manifest as workflow artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: skyblue-ipk-manifest
+          path: dist/skyblue-manifest.json
+          if-no-files-found: warn
+          retention-days: 30

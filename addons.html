@@ -51,7 +51,7 @@ function render(){
    item.available_packages.forEach((pkg,index)=>{
     const u=safeUrl(pkg.download_url);if(!u||!pkg.sha256||!/^[a-f0-9]{64}$/i.test(pkg.sha256))return;
     const file='/tmp/o4t-'+String(item.id||'addon').replace(/[^a-zA-Z0-9_-]/g,'-')+'-'+index+'.ipk';
-    const command='f='+file+'; wget -O "$f" '+JSON.stringify(u)+' && echo \\' + pkg.sha256 + '  \\'"$f" | sha256sum -c - && opkg install "$f"; r=$?; rm -f "$f"; exit $r';
+    const command=`f=${file}; wget -O "$f" ${JSON.stringify(u)} && echo '${pkg.sha256}  '"$f" | sha256sum -c - && opkg install "$f"; r=$?; rm -f "$f"; exit $r`;
     const b=el('button','primary','نسخ أمر Telnet بالبصمة');
     b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(command);b.textContent='تم نسخ الأمر ✓'}catch(_){b.textContent='تعذر النسخ'}});
     actions.append(b);

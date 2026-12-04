@@ -359,18 +359,24 @@
       "description": "المتجر الرسمي لإضافات SkyBlue والسكنات والبيكونات وملفات القنوات والنسخ السحابي.",
       "status": "published",
       "latest_version": "0.9.10",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-store--enigma2-plugin-extensions-skybluestore_0.9.10_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-store--enigma2-plugin-extensions-skybluestore_0.9.10_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-store--enigma2-plugin-extensions-skybluestore_0.9.10_all.ipk",
+          "sha256": "cd4999013c94229d591ed851bab2732f8c1b1fb58296ca75145e41974755775a"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluestore_0.9.10_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "متجر Enigma2",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -380,18 +386,24 @@
       "description": "بلجن تشغيل الشيرنج والأقمار الصناعية وفتح فيدات BISS. يتطلب كود تفعيل حسب المصدر.",
       "status": "published",
       "latest_version": "1.8.41",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-e2--enigma2-plugin-extensions-skyblue_1.8.41_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-e2--enigma2-plugin-extensions-skyblue_1.8.41_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-e2--enigma2-plugin-extensions-skyblue_1.8.41_all.ipk",
+          "sha256": "7bbfcc0bc1bd18bf1698e62c6699554145afc036620a8537a7f088814e166e95"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblue_1.8.41_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -401,18 +413,24 @@
       "description": "مشغل IPTV للأفلام والقنوات مع دعم Xtream وM3U وStalker وأجهزة Amlogic. يتطلب مراجعة التوافق والتفعيل.",
       "status": "published",
       "latest_version": "13.1.0",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-iptv--enigma2-plugin-extensions-skyblueiptv_13.1.0_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-iptv--enigma2-plugin-extensions-skyblueiptv_13.1.0_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-iptv--enigma2-plugin-extensions-skyblueiptv_13.1.0_all.ipk",
+          "sha256": "52170d4b7eb040729bc594d750e526bea0690f047328bfc69e8e5028ea540fb5"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblueiptv_13.1.0_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2 / Amlogic",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -422,18 +440,24 @@
       "description": "متصفح 4K ويوتيوب مع خدمات سحابية؛ تحقق من متطلبات الخدمة قبل التثبيت.",
       "status": "published",
       "latest_version": "9.3.1",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-browser--enigma2-plugin-extensions-skybluebrowser_9.3.1_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-browser--enigma2-plugin-extensions-skybluebrowser_9.3.1_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-browser--enigma2-plugin-extensions-skybluebrowser_9.3.1_all.ipk",
+          "sha256": "772d9f91b0be8bb7752f9dc9aeddf3ee19cb2d1fc9c0925b0f0cfd0438c0fd19"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluebrowser_9.3.1_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2 4K / Amlogic",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -443,18 +467,24 @@
       "description": "أدوات ترجمة DVB وTeletext وملفات SRT والترجمة الصوتية وفق وصف المصدر.",
       "status": "published",
       "latest_version": "0.4.33",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-subtitles--enigma2-plugin-extensions-skyblue-subtitles_0.4.33_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-subtitles--enigma2-plugin-extensions-skyblue-subtitles_0.4.33_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-subtitles--enigma2-plugin-extensions-skyblue-subtitles_0.4.33_all.ipk",
+          "sha256": "98cbe3cf87a56da99aa53529d060fd4d142819cff0a3b6f1923f799f17faac9d"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblue-subtitles_0.4.33_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -464,18 +494,24 @@
       "description": "عرض قوة وجودة الإشارة ومعلومات القناة ومؤشرات الاستقبال.",
       "status": "published",
       "latest_version": "1.3.1",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-signal--enigma2-plugin-extensions-skybluesignal_1.3.1_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-signal--enigma2-plugin-extensions-skybluesignal_1.3.1_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-signal--enigma2-plugin-extensions-skybluesignal_1.3.1_all.ipk",
+          "sha256": "3d3b29e3c07a306869f757d81c8c7d8abfc3fec4fce0b37dc7d1af719fea6fe8"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluesignal_1.3.1_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2 / Amlogic",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -485,18 +521,24 @@
       "description": "مشغل فيدات 4:2:2 لأجهزة Enigma2 4K حسب وصف الناشر.",
       "status": "published",
       "latest_version": "1.1.4",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-422--enigma2-plugin-extensions-skyblue422_1.1.4_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-422--enigma2-plugin-extensions-skyblue422_1.1.4_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-422--enigma2-plugin-extensions-skyblue422_1.1.4_all.ipk",
+          "sha256": "eba5fa85355e7fe76bee44bd09e4424ae60ae6a982c2f94a89a5f4658c06a08c"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblue422_1.1.4_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2 4K",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -506,18 +548,24 @@
       "description": "تلوين وإبراز القنوات والباقات داخل قائمة القنوات.",
       "status": "published",
       "latest_version": "2.0.0",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-chroma--enigma2-plugin-extensions-skybluechroma_2.0.0_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-chroma--enigma2-plugin-extensions-skybluechroma_2.0.0_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-chroma--enigma2-plugin-extensions-skybluechroma_2.0.0_all.ipk",
+          "sha256": "051a0d17182a2c4953bacfb72ec376c97dc8d4c6b39c5817b5ee71967a7b0a43"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluechroma_2.0.0_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2 / Amlogic",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -527,18 +575,24 @@
       "description": "بحث أعمى عن الترددات والفيدات مع اكتشاف عبر NIT.",
       "status": "published",
       "latest_version": "1.0.1",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-randomscan--enigma2-plugin-extensions-skyblueblindscan_1.0.1_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-randomscan--enigma2-plugin-extensions-skyblueblindscan_1.0.1_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-randomscan--enigma2-plugin-extensions-skyblueblindscan_1.0.1_all.ipk",
+          "sha256": "91e01f6787b44e0385f852b32056c010b47e7bfdd266f6a7379138089e685fef"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblueblindscan_1.0.1_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -548,18 +602,24 @@
       "description": "أدوات البحث السريع والمنظم عن القنوات والترددات.",
       "status": "published",
       "latest_version": "0.4.7",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-scan--enigma2-plugin-extensions-skybluescan_0.4.7_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-scan--enigma2-plugin-extensions-skybluescan_0.4.7_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-scan--enigma2-plugin-extensions-skybluescan_0.4.7_all.ipk",
+          "sha256": "49d9a75427880c8f1efda24d8ed5e38dd4c75c79084a18aa93695f48392bf155"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluescan_0.4.7_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -569,18 +629,24 @@
       "description": "تصميم وتحميل شعارات القنوات (Picons) وتحديثها تلقائياً حسب بيانات القناة.",
       "status": "published",
       "latest_version": "1.5.5",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-picon--enigma2-plugin-extensions-skybluepicon_1.5.5_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-picon--enigma2-plugin-extensions-skybluepicon_1.5.5_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-picon--enigma2-plugin-extensions-skybluepicon_1.5.5_all.ipk",
+          "sha256": "0d7d5b0da44ef9a5a613e433116e6a8d8f793dc3e8a8a2d227bd2837a8b0a932"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluepicon_1.5.5_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -590,18 +656,24 @@
       "description": "تخصيص شاشة العرض الأمامية LCD/VFD لأجهزة Enigma2 4K.",
       "status": "published",
       "latest_version": "3.3-r1",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-display--enigma2-plugin-extensions-skybluedisplay_3.3-r1_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-display--enigma2-plugin-extensions-skybluedisplay_3.3-r1_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-display--enigma2-plugin-extensions-skybluedisplay_3.3-r1_all.ipk",
+          "sha256": "02a63695d5fe5d1d9a2907cf7b66e1374455de1d998de15cc5e5ab1328bcbc4a"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluedisplay_3.3-r1_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2 4K",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     },
     {
@@ -611,18 +683,24 @@
       "description": "حزمة سكنات Full HD مع دعم Python 3 وصور Enigma2 متعددة.",
       "status": "published",
       "latest_version": "1.0.2",
-      "package_url": "",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-skins--enigma2-plugin-extensions-skyblueskins_1.0.2_all.ipk",
       "package_format": "ipk",
-      "available_packages": [],
+      "available_packages": [
+        {
+          "filename": "skyblue-skins--enigma2-plugin-extensions-skyblueskins_1.0.2_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-skins--enigma2-plugin-extensions-skyblueskins_1.0.2_all.ipk",
+          "sha256": "b46158687a688fb6339e9925ceabb9695590e449adea607f103487e3d654da0c"
+        }
+      ],
       "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblueskins_1.0.2_all.ipk",
       "source_label": "تحميل من المصدر الرسمي SkyBlue",
       "source_host": "updates.skyblue1.us",
       "icon": "",
       "screenshots": [],
       "supported_models": [],
-      "compatibility_status": "not-tested",
-      "compatibility_note": "Enigma2 FHD",
-      "latest_manifest": "",
+      "compatibility_status": "unverified",
+      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
+      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     }
   ]

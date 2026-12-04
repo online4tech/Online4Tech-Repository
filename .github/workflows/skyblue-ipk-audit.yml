@@ -1,0 +1,94 @@
+name: SkyBlue IPK Source Audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: skyblue-ipk-audit
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout catalog
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Inspect official SkyBlue IPK sources (no mirroring)
+        run: |
+          python - <<'PY'
+          import json, hashlib, urllib.request, tarfile, io, re
+          from pathlib import Path
+          catalog = json.loads(Path("catalog/addons/plugins.json").read_text(encoding="utf-8"))
+          items = [x for x in catalog.get("items", []) if x.get("source_host") == "updates.skyblue1.us" and x.get("source_url")]
+          report = {"source": "https://updates.skyblue1.us", "policy": "audit-only; binaries are not retained or redistributed", "checked": 0, "results": []}
+          for item in items:
+              row = {"id": item.get("id"), "name": item.get("name"), "version": item.get("latest_version"), "url": item["source_url"]}
+              try:
+                  req = urllib.request.Request(item["source_url"], headers={"User-Agent": "Online4Tech-SkyBlue-Audit/1.0"})
+                  with urllib.request.urlopen(req, timeout=45) as response:
+                      data = response.read(300 * 1024 * 1024 + 1)
+                      row["http_status"] = response.status
+                      row["content_type"] = response.headers.get("Content-Type", "")
+                  if len(data) > 300 * 1024 * 1024:
+                      raise ValueError("Package exceeds 300 MiB audit limit")
+                  row["size_bytes"] = len(data)
+                  row["sha256"] = hashlib.sha256(data).hexdigest()
+                  if not data.startswith(b"!<arch>\\n"):
+                      raise ValueError("Downloaded file is not an IPK/ar archive")
+                  members = []
+                  pos = 8
+                  while pos + 60 <= len(data):
+                      header = data[pos:pos+60]
+                      if header[58:60] != b"`\\n":
+                          raise ValueError("Invalid ar member header")
+                      name = header[:16].decode("ascii", "replace").strip().rstrip("/")
+                      try: size = int(header[48:58].decode("ascii").strip())
+                      except Exception: raise ValueError("Invalid ar member size")
+                      start, end = pos + 60, pos + 60 + size
+                      if end > len(data): raise ValueError("Truncated ar member")
+                      members.append((name, data[start:end]))
+                      pos = end + (size % 2)
+                  row["archive_members"] = [n for n, _ in members]
+                  control = next((b for n, b in members if n.startswith("control.tar")), None)
+                  if control:
+                      try:
+                          with tarfile.open(fileobj=io.BytesIO(control), mode="r:*") as tf:
+                              f = next((m for m in tf.getmembers() if m.name.lstrip("./") == "control"), None)
+                              if f:
+                                  raw = tf.extractfile(f).read().decode("utf-8", "replace")
+                                  fields = {}
+                                  for line in raw.splitlines():
+                                      if ": " in line and not line.startswith(" "):
+                                          k, v = line.split(": ", 1); fields[k] = v
+                                  row["control"] = {k: fields.get(k) for k in ("Package", "Version", "Architecture", "Maintainer", "License", "Depends")}
+                      except Exception as exc:
+                          row["control_inspection"] = "unavailable: " + str(exc)[:180]
+                  row["status"] = "PASS"
+              except Exception as exc:
+                  row["status"] = "FAIL"
+                  row["error"] = str(exc)[:300]
+              report["checked"] += 1
+              report["results"].append(row)
+              print(json.dumps(row, ensure_ascii=False))
+          Path("skyblue-ipk-audit.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          failures = [x for x in report["results"] if x["status"] != "PASS"]
+          print(f"Checked {report['checked']} packages; failures={len(failures)}")
+          if failures:
+              raise SystemExit(1)
+          PY
+
+      - name: Upload audit report only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: skyblue-ipk-audit-report
+          path: skyblue-ipk-audit.json
+          if-no-files-found: warn
+          retention-days: 14

@@ -47,6 +47,16 @@ function render(){
   const shots=el('div','shots');(item.screenshots||[]).slice(0,8).forEach(p=>{const u=safeUrl(p);if(u){const im=el('img');im.loading='lazy';im.src=u;im.alt=item.name||'Screenshot';shots.append(im)}});if(shots.childElementCount)card.append(shots);
   const actions=el('div','actions');
   if(item.package_url){const a=el('a','tab primary','تحميل الحزمة');a.href=safeUrl(item.package_url);a.target='_blank';a.rel='noopener';if(a.href)actions.append(a)}else if(item.source_url){const a=el('a','tab primary',item.source_label||'تحميل من المصدر');a.href=safeUrl(item.source_url);a.target='_blank';a.rel='noopener';if(a.href)actions.append(a)}
+  if(item.package_format==='ipk'&&Array.isArray(item.available_packages)){
+   item.available_packages.forEach((pkg,index)=>{
+    const u=safeUrl(pkg.download_url);if(!u||!pkg.sha256||!/^[a-f0-9]{64}$/i.test(pkg.sha256))return;
+    const file='/tmp/o4t-'+String(item.id||'addon').replace(/[^a-zA-Z0-9_-]/g,'-')+'-'+index+'.ipk';
+    const command='f='+file+'; wget -O "$f" '+JSON.stringify(u)+' && echo \\' + pkg.sha256 + '  \\'"$f" | sha256sum -c - && opkg install "$f"; r=$?; rm -f "$f"; exit $r';
+    const b=el('button','primary','نسخ أمر Telnet بالبصمة');
+    b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(command);b.textContent='تم نسخ الأمر ✓'}catch(_){b.textContent='تعذر النسخ'}});
+    actions.append(b);
+   });
+  }
   if(item.latest_manifest){const a=el('a','tab','تفاصيل الإصدار');a.href=safeUrl(item.latest_manifest);a.target='_blank';a.rel='noopener';actions.append(a)}
   if(item.install_url){const cmd='wget -qO- '+safeUrl(item.install_url)+' | sh';const b=el('button','primary','نسخ أمر التثبيت');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(cmd);b.textContent='تم نسخ الأمر'}catch(_){b.textContent='تعذر النسخ'}});actions.append(b)}
   if(Array.isArray(item.available_packages)&&item.available_packages.length>1){

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T20:29:28.622Z",
+  "generated_at": "2026-12-05T08:46:30.648205+00:00",
   "items": [
     {
       "id": "advancedscreenshot",
@@ -236,6 +236,2004 @@
       "install_url": ""
     },
     {
+      "id": "o4t-advancedbootlogo",
+      "kind": "plugin",
+      "name": "O4T Advancedbootlogo",
+      "description": "ملفات O4T Advancedbootlogo — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-advancedbootlogo--advancedbootlogo__advancedbootlogo.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "advancedbootlogo.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-advancedbootlogo--advancedbootlogo__advancedbootlogo.tar.gz",
+          "sha256": "2e65ec061903159bba6f9c096c2aa989c5bd1d5be3f5a981df3c5b04040f5103"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-advancedbootlogo/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-astra-sm",
+      "kind": "plugin",
+      "name": "O4T Astra Sm",
+      "description": "ملفات O4T Astra Sm — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-astra-sm--astra-sm__astra-sm.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "astra-sm-0.2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-astra-sm--astra-sm__astra-sm-0.2.tar.gz",
+          "sha256": "d47579bb880a7468598ae2d668f20ca0f3b5f1cbffe1778af46674438e6cb87d"
+        },
+        {
+          "filename": "astra-sm.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-astra-sm--astra-sm__astra-sm.ipk",
+          "sha256": "04b3812a2afd1006fa499202b273c27c62cf1040dc7025f6d7291d3cee14188b"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-astra-sm/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-audi06",
+      "kind": "plugin",
+      "name": "O4T Audi06",
+      "description": "ملفات O4T Audi06 — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-audi06--audi06_19__oscam-11945-emu-802.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "oscam-11.578-emu-r798.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-audi06--audi06_19__oscam-11.578-emu-r798.ipk",
+          "sha256": "6059669e03cbe80c82953db273995e93a67faf084b01661a6894df9ae4ff254e"
+        },
+        {
+          "filename": "oscam-11833-emu-802.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-audi06--audi06_19__oscam-11833-emu-802.ipk",
+          "sha256": "59613ce47c06d08d65e585e004c69dc85d7fab05ccb85c510648e4cdd4161530"
+        },
+        {
+          "filename": "oscam-11945-emu-802.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-audi06--audi06_19__oscam-11945-emu-802.ipk",
+          "sha256": "d13c5c83f0fc96eb2724a9143754305553836fb79b0bfcde443dba4fa38f44b4"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-audi06/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-bg",
+      "kind": "plugin",
+      "name": "O4T Bg",
+      "description": "ملفات O4T Bg — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-waves.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bg-batman.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-batman.tar.gz",
+          "sha256": "e4c1d0e2db5b6e147176067f979789949b0762004b461048d98f273085e0ac87"
+        },
+        {
+          "filename": "bg-green-art.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-green-art.tar.gz",
+          "sha256": "30a579b698fff1efca9b6b5e5439012763f2355cd93848951877bdb2d0044694"
+        },
+        {
+          "filename": "bg-lion.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-lion.tar.gz",
+          "sha256": "b7889cc2bf5024acf6ff1e259eeaf9bd685de0e841ee7a2dc5c2c018888c8d1b"
+        },
+        {
+          "filename": "bg-maps.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-maps.tar.gz",
+          "sha256": "25382c851d7a02cabfd9a7116d5fc4aa654700d20fcc3605787800f230cf295b"
+        },
+        {
+          "filename": "bg-metal.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-metal.tar.gz",
+          "sha256": "b50663b5be1653bb72d7962a3b7bc3e045512c00684bdbccbe425673e5818c35"
+        },
+        {
+          "filename": "bg-orange-art.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-orange-art.tar.gz",
+          "sha256": "cb51329ea504528f4ab5556f20169766939806959d6674abc0b25a91061a51dc"
+        },
+        {
+          "filename": "bg-red-art.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-red-art.tar.gz",
+          "sha256": "e3b1cc65a0b6e51da8a3efda7b46ab79c749dfa3a3dd2eda7cafbdcb9eef4b7c"
+        },
+        {
+          "filename": "bg-ribbons.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-ribbons.tar.gz",
+          "sha256": "e6996b57fe1930e1055e49289d1171e10f897a209260ee7a70e6f247c3c0e6ea"
+        },
+        {
+          "filename": "bg-square.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-square.tar.gz",
+          "sha256": "2cb4733e4bf6f8d207b6709d863c88583b2e901020a9c833c1b650966c1fbe09"
+        },
+        {
+          "filename": "bg-waves.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bg--bg__bg-waves.tar.gz",
+          "sha256": "854983fa629f4a28bc462f66e34ca00e37ff01b110990dbcbd2c7b3cbb2f1523"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-bg/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-bissfeedautokey",
+      "kind": "plugin",
+      "name": "O4T Bissfeedautokey",
+      "description": "ملفات O4T Bissfeedautokey — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-bissfeedautokey--bissfeedautokey__bissfeedautokey-py3-2.8.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bissfeedautokey-py2-2.8.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-bissfeedautokey--bissfeedautokey__bissfeedautokey-py2-2.8.tar.gz",
+          "sha256": "d2d1bb4951f3168525cd149e65abeecdd313ab612adab17ad44b859496dbc5b4"
+        },
+        {
+          "filename": "bissfeedautokey-py3-2.8.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-bissfeedautokey--bissfeedautokey__bissfeedautokey-py3-2.8.tar.gz",
+          "sha256": "00ce0153be665b27865cabe121f0f92ebfc75f1789d6025d0d823f251c8906a8"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-bissfeedautokey/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-bootlogokids",
+      "kind": "plugin",
+      "name": "O4T Bootlogokids",
+      "description": "ملفات O4T Bootlogokids — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootlogokids--bootlogokids__bootlogokids-stony272.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogokids-stony272.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootlogokids--bootlogokids__bootlogokids-stony272.tar.gz",
+          "sha256": "35422a196c5945f7c69627ef1242ee06ba375a49bf1cffa6bd18eb2d5ba0d5ea"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-bootlogokids/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-bootlogoswapper",
+      "kind": "plugin",
+      "name": "O4T Bootlogoswapper",
+      "description": "ملفات O4T Bootlogoswapper — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootlogoswapper--bootlogoswapper__bootlogos-eliesat-special-edition-1.0.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogo-swapper.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootlogoswapper--bootlogoswapper__bootlogo-swapper.tar.gz",
+          "sha256": "a15cd9ef100a0d062d7df687803029525de1907d5a96ec3361fe63081cdfc146"
+        },
+        {
+          "filename": "bootlogos-eliesat-special-edition-1.0.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootlogoswapper--bootlogoswapper__bootlogos-eliesat-special-edition-1.0.tar.gz",
+          "sha256": "7e78ecdf991d7fd0327d25738d699e71516bbd0edcc46195654b8c4ae0f508c4"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-bootlogoswapper/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-bootvideo",
+      "kind": "plugin",
+      "name": "O4T Bootvideo",
+      "description": "ملفات O4T Bootvideo — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootvideo--bootvideo__enigma2.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "aquarium.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootvideo--bootvideo__aquarium.tar.gz",
+          "sha256": "1509178a670139868683cab305eed5e6da858bd86e07bb6bc26d2c9353d702bc"
+        },
+        {
+          "filename": "christmas-fireplace.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootvideo--bootvideo__christmas-fireplace.tar.gz",
+          "sha256": "a405b003d5e9ff24476574a07da5a015bef7232ddc348a26cf73c43462b6add9"
+        },
+        {
+          "filename": "enigma2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootvideo--bootvideo__enigma2.tar.gz",
+          "sha256": "6716324e7af5ed23a8f7d9e76400ac6e58ee7e12114e730d2c3c70483a3c3b59"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-bootvideo/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-bootvideo1",
+      "kind": "plugin",
+      "name": "O4T Bootvideo1",
+      "description": "ملفات O4T Bootvideo1 — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootvideo1--bootvideo1__openatv.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "openatv.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-bootvideo1--bootvideo1__openatv.tar.gz",
+          "sha256": "72d69297682938bb4393abcef60e49a5713d5505d19e1833207fae7b18da52c2"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-bootvideo1/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-cccam",
+      "kind": "plugin",
+      "name": "O4T Cccam",
+      "description": "ملفات O4T Cccam — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-cccam--cccam__cccam-239-r6.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "cccam-239-r6.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-cccam--cccam__cccam-239-r6.ipk",
+          "sha256": "b0305b2022c01241d84bd02d6f7ae10c4dcdbf021d7f28583f75c25988df2569"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-cccam/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-cccaminfo",
+      "kind": "plugin",
+      "name": "O4T Cccaminfo",
+      "description": "ملفات O4T Cccaminfo — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-cccaminfo--cccaminfo__cccaminfo.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "cccaminfo.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-cccaminfo--cccaminfo__cccaminfo.tar.gz",
+          "sha256": "8563c59c1f24ee74aba79cdf860693889faf5c35abfecbf6d69bc3e4f1cfdbe4"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-cccaminfo/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-christmas",
+      "kind": "plugin",
+      "name": "O4T Christmas",
+      "description": "ملفات O4T Christmas — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-christmas--christmas__bootlogos-christmas-1.0.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogos-christmas-1.0.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-christmas--christmas__bootlogos-christmas-1.0.tar.gz",
+          "sha256": "573289b581ee02decaa1367ca00e64cfb17e4a44b187607cc49c6a3d7c15b28c"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-christmas/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-city",
+      "kind": "plugin",
+      "name": "O4T City",
+      "description": "ملفات O4T City — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-city--city__bootlogos-city-1.0.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogos-city-1.0.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-city--city__bootlogos-city-1.0.tar.gz",
+          "sha256": "54b124e1d7730b51087fb1d117531752f270dc4eea6462fad9f389794a9a7384"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-city/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-coffee",
+      "kind": "plugin",
+      "name": "O4T Coffee",
+      "description": "ملفات O4T Coffee — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-coffee--coffee__bootlogos-coffee-1.0.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogos-coffee-1.0.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-coffee--coffee__bootlogos-coffee-1.0.tar.gz",
+          "sha256": "778ad2db196aa6fe96c8aa79e780bbbf903d867a072231b9411e6dbda56595ee"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-coffee/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-dreamosatxline",
+      "kind": "plugin",
+      "name": "O4T Dreamosatxline",
+      "description": "ملفات O4T Dreamosatxline — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-dreamosatxline--dreamosatxline__dreamosatxline.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "dreamosatxline.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-dreamosatxline--dreamosatxline__dreamosatxline.tar.gz",
+          "sha256": "61383c7777e11829a2a259ae6d78be42517b1a749a4fb944b4033d7bf5816c55"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-dreamosatxline/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-e2bisskeyseditor",
+      "kind": "plugin",
+      "name": "O4T E2Bisskeyseditor",
+      "description": "ملفات O4T E2Bisskeyseditor — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-e2bisskeyseditor--e2Bisskeyseditor__e2Bisskeyseditor.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "e2Bisskeyseditor.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-e2bisskeyseditor--e2Bisskeyseditor__e2Bisskeyseditor.tar.gz",
+          "sha256": "7a9c8272ff66c3bec0647c15b9530ee7077b7ccd6c36a10f23fac10f6b817025"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-e2bisskeyseditor/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-easy-cccam",
+      "kind": "plugin",
+      "name": "O4T Easy Cccam",
+      "description": "ملفات O4T Easy Cccam — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://github.com/emil237/plugins.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-easy-cccam--easy-cccam__easy-cccam.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "easy-cccam.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-easy-cccam--easy-cccam__easy-cccam.tar.gz",
+          "sha256": "320273ff6ef544d1fda0bdeaa51ca2615da48f174849f82790198b6229be5df6"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-easy-cccam/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-egamiboot",
+      "kind": "plugin",
+      "name": "O4T Egamiboot",
+      "description": "ملفات O4T Egamiboot — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-egamiboot--egamiboot__egamiboot.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "egamiboot.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-egamiboot--egamiboot__egamiboot.tar.gz",
+          "sha256": "9292ad74d7453ca9cf30bbaa24ab73aaa8ffc0281d053f6e9366dd929d017eb3"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-egamiboot/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-eliesat",
+      "kind": "plugin",
+      "name": "O4T Eliesat",
+      "description": "ملفات O4T Eliesat — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-eliesat--eliesat__bootlogos-eliesat-special-edition-1.0.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogos-eliesat-special-edition-1.0.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-eliesat--eliesat__bootlogos-eliesat-special-edition-1.0.tar.gz",
+          "sha256": "7e78ecdf991d7fd0327d25738d699e71516bbd0edcc46195654b8c4ae0f508c4"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-eliesat/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-eliesat-display",
+      "kind": "plugin",
+      "name": "O4T Eliesat Display",
+      "description": "ملفات O4T Eliesat Display — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-eliesat-display--bootlogo-swapper.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogo-swapper.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-eliesat-display--bootlogo-swapper.tar.gz",
+          "sha256": "a15cd9ef100a0d062d7df687803029525de1907d5a96ec3361fe63081cdfc146"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-eliesat-display/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-enigma2readeradder",
+      "kind": "plugin",
+      "name": "O4T Enigma2Readeradder",
+      "description": "ملفات O4T Enigma2Readeradder — مستضافة بواسطة Online4Tech. المطور الأصلي: Emil Nabil. المصدر: https://github.com/emilnabil/download-plugins.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-enigma2readeradder--enigma2readeradder__enigma2readeradder.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "enigma2readeradder.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-enigma2readeradder--enigma2readeradder__enigma2readeradder.tar.gz",
+          "sha256": "5d9024a47ab29a3700bb927bebfc67d85675f927e2b1fb2b64400f55a5693833"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-enigma2readeradder/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-euro2024",
+      "kind": "plugin",
+      "name": "O4T Euro2024",
+      "description": "ملفات O4T Euro2024 — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-euro2024--euro2024__bootlogos-euro2024.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogos-euro2024.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-euro2024--euro2024__bootlogos-euro2024.tar.gz",
+          "sha256": "5ccd954678df9cbdaa8548a26d6065e3574a7e415c8ee5365f898396f9e4da80"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-euro2024/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-freeserver",
+      "kind": "plugin",
+      "name": "O4T Freeserver",
+      "description": "ملفات O4T Freeserver — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-freeserver--freeserver__freeserver-8.3.8-r1.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "freeserver-8.3.8-r1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-freeserver--freeserver__freeserver-8.3.8-r1.tar.gz",
+          "sha256": "17420e600b5048b6b67a8478d8961f74f9913dd083a4c35f323a10ea7102eec5"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-freeserver/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-house",
+      "kind": "plugin",
+      "name": "O4T House",
+      "description": "ملفات O4T House — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-house--house__bootlogos-house-1.0.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogos-house-1.0.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-house--house__bootlogos-house-1.0.tar.gz",
+          "sha256": "4f8bb7f4fcfffeea6bc6c1bab0f9a0d20e666ec04e8ae86513eb27d5aafc1873"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-house/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-image-downloader",
+      "kind": "plugin",
+      "name": "O4T Image Downloader",
+      "description": "ملفات O4T Image Downloader — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-images-library-20261129/o4t-image-downloader--image-downloader__image-downloader.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "image-downloader.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-images-library-20261129/o4t-image-downloader--image-downloader__image-downloader.tar.gz",
+          "sha256": "38dc4cf775e64a4a0cb7f1424629ef6449a994018c771afe0fc56dff108369a1"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-image-downloader/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-kite888",
+      "kind": "plugin",
+      "name": "O4T Kite888",
+      "description": "ملفات O4T Kite888 — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11886.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "oscamicamall-v20.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamall-v20.ipk",
+          "sha256": "4656d8bb0b65e2d8f3332a492c27e7531e8ad5c8863e1088ac322207e768c338"
+        },
+        {
+          "filename": "oscamicamall-v9.2.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamall-v9.2.ipk",
+          "sha256": "3f95021e268196f2235a24cdb9c94d0ba92349c8e0833fe5a7284b26b18a1128"
+        },
+        {
+          "filename": "oscamicamnew-11777.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11777.ipk",
+          "sha256": "dae2a8a45586ad24da726e428976af0daca69da355bfafb4eb97955d4fc27bcc"
+        },
+        {
+          "filename": "oscamicamnew-11805.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11805.ipk",
+          "sha256": "cfd6feb067dcc8dd69e8112058d0cfb63a4631d3765a788dcdd93e34a348a951"
+        },
+        {
+          "filename": "oscamicamnew-11812.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11812.ipk",
+          "sha256": "75e48aac3294a3b27528e1a467c0cf45842a8f7705284a77a26632e5fd27c044"
+        },
+        {
+          "filename": "oscamicamnew-11823.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11823.ipk",
+          "sha256": "1a1110d12701e115000010994a284d0a12c29cbb5b771d86a43ead430cb71b02"
+        },
+        {
+          "filename": "oscamicamnew-11836.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11836.ipk",
+          "sha256": "6d2bceea589b753a48084789e4e9219b4f60485633c47a86e4ce6018ad6b8c62"
+        },
+        {
+          "filename": "oscamicamnew-11838.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11838.ipk",
+          "sha256": "2f529bdc812c2b9879dcc7f245e7b8bd5f26fc17c3d3927f9a994d19582276fb"
+        },
+        {
+          "filename": "oscamicamnew-11863.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11863.ipk",
+          "sha256": "53761ee2cd2b64ce6ff4849058cec865f64650fc4a92e871fba6a9b64ce397b4"
+        },
+        {
+          "filename": "oscamicamnew-11868.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11868.ipk",
+          "sha256": "2f05138d4875c8ac0920c49d436f89e7eec5d6c97fa2204f62bc9acdbfb9f8fd"
+        },
+        {
+          "filename": "oscamicamnew-11886.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-kite888--kite888__oscamicamnew-11886.ipk",
+          "sha256": "e2d5a7c8d259864aa603f93a498d1a7200ff57ecec87b088977e8eed74a6776b"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-kite888/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-lcdskin",
+      "kind": "plugin",
+      "name": "O4T Lcdskin",
+      "description": "ملفات O4T Lcdskin — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-9.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "lcdskin-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-1.tar.gz",
+          "sha256": "6d608a54b37fb6faa3003209cceb75ee129bc71c963396303a4ee2a6fef080f4"
+        },
+        {
+          "filename": "lcdskin-10.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-10.tar.gz",
+          "sha256": "4150e7e94e378601d7b406a94375f94ba57ebe9576b27e3d70bce6e2af32551c"
+        },
+        {
+          "filename": "lcdskin-11.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-11.tar.gz",
+          "sha256": "c4531eea6be766603653390a60399c3be8c2e1b93ce018a06502f87b41a6f661"
+        },
+        {
+          "filename": "lcdskin-12.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-12.tar.gz",
+          "sha256": "c6f9951b847bcd92b5dca3916ed3fd6b4b83bd9c04488c1ad69931df0cbe4987"
+        },
+        {
+          "filename": "lcdskin-13.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-13.tar.gz",
+          "sha256": "26a055c7be99b07210754f2d1e7549fcf59af1cfe290fd555ec4254779826389"
+        },
+        {
+          "filename": "lcdskin-2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-2.tar.gz",
+          "sha256": "473de0eb61aba5f97d09eb153632522285ab724eec534fa0bc86e12524d73ffd"
+        },
+        {
+          "filename": "lcdskin-3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-3.tar.gz",
+          "sha256": "0da4b74e195d20ac060f45ef59d7f3743bf05ccb5f224c6d5b81f11b05863d8e"
+        },
+        {
+          "filename": "lcdskin-4.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-4.tar.gz",
+          "sha256": "0ef3665ea01c07573f5e3e293d64bf1e5e081894c3fb55824915986f24e83ad5"
+        },
+        {
+          "filename": "lcdskin-5.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-5.tar.gz",
+          "sha256": "4f766a34dd9cbbffd65206cc4423270b4cf10da5be05193ba162815b71e53025"
+        },
+        {
+          "filename": "lcdskin-6.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-6.tar.gz",
+          "sha256": "160455bd9ae5db87d4c837cffdcf1a54f0e7e78ee4ecd949ad7677e33294d7aa"
+        },
+        {
+          "filename": "lcdskin-7.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-7.tar.gz",
+          "sha256": "be523dc217cac32e4475226dd9b3bdaa97d18524f077e04caf2fa70c5c36a3d1"
+        },
+        {
+          "filename": "lcdskin-8.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-8.tar.gz",
+          "sha256": "b25bcc822e0bb4a4bcafb9b9fa75dc622ada99110353b6dc1ff5ea1fec9ecdfb"
+        },
+        {
+          "filename": "lcdskin-9.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-lcdskin--lcdskin__lcdskin-9.tar.gz",
+          "sha256": "d0c7b4691190d99b4ee9e10c0eabf133cacff5253e9150bebe703ba6bdf9a0b7"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-lcdskin/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-levi",
+      "kind": "plugin",
+      "name": "O4T Levi",
+      "description": "ملفات O4T Levi — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__oscam-11950-emu-803.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "enigma2-plugin-softcams-cccam-levi45_232_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__enigma2-plugin-softcams-cccam-levi45_232_all.ipk",
+          "sha256": "8961507f6a6fd30ce7340760526b46d842ecda3fd8babb226c680afc0f5eb602"
+        },
+        {
+          "filename": "enigma2-softcams-oscam-all-images_11939-emu-802-arm+mips_all.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__enigma2-softcams-oscam-all-images_11939-emu-802-arm-mips_all.ipk",
+          "sha256": "e1c734b083bfb57069d1aca16516bfde73417661823c111765d80a73d50c7f57"
+        },
+        {
+          "filename": "oscam-11815-emu-802.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__oscam-11815-emu-802.ipk",
+          "sha256": "93e63b565fd580f5ad6604c77cebd7a91fc2afef8c690978ff5d269afe2feec4"
+        },
+        {
+          "filename": "oscam-11827-emu-802.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__oscam-11827-emu-802.ipk",
+          "sha256": "3bf0fabc0f55bd934f458ced9478535f0e942b406e87a74662b5d3c1ccfbf75a"
+        },
+        {
+          "filename": "oscam-11887-emu-803.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__oscam-11887-emu-803.ipk",
+          "sha256": "09daf3b2682d58d56505b3af86635b02f654a62a3f2e9b67f91b1651a4970691"
+        },
+        {
+          "filename": "oscam-11950-emu-803.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi--levi__oscam-11950-emu-803.ipk",
+          "sha256": "e7a859dc77eaaa09a684e7e6d17e8ade7adf7a4b341cd6c87114bb5e500a9b2a"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-levi/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-levi45-freeserver",
+      "kind": "plugin",
+      "name": "O4T Levi45 Freeserver",
+      "description": "ملفات O4T Levi45 Freeserver — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi45-freeserver--levi45-freeserver__levi45-freeserver.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "levi45-freeserver.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-levi45-freeserver--levi45-freeserver__levi45-freeserver.tar.gz",
+          "sha256": "7c0e70b34be54fcb51c5565d7f40fcf73304af6884d5231e1d4da896fa596e40"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-levi45-freeserver/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-linuxsat25",
+      "kind": "plugin",
+      "name": "O4T Linuxsat25",
+      "description": "ملفات O4T Linuxsat25 — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-linuxsat25--linuxsat25__oscam-11.725-emu-r798.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "oscam-11.725-emu-r798.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-linuxsat25--linuxsat25__oscam-11.725-emu-r798.ipk",
+          "sha256": "23f6418029e879baada70131cc45912eb04c8cd45a1fc2dac989411351a7b5ab"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-linuxsat25/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-mgcamd",
+      "kind": "plugin",
+      "name": "O4T Mgcamd",
+      "description": "ملفات O4T Mgcamd — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mgcamd--mgcamd__mgcamd1.46-1.0-r3.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "mgcamd1.46-1.0-r3.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mgcamd--mgcamd__mgcamd1.46-1.0-r3.ipk",
+          "sha256": "68589659a064ef4a8ddb267ab922ef9d37f22ac039df95e6891c2b02b23c24e4"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-mgcamd/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-mohamed-os",
+      "kind": "plugin",
+      "name": "O4T Mohamed Os",
+      "description": "ملفات O4T Mohamed Os — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__ultracam-oscam-11950-emu-r802.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "gosatplus-2.0.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__gosatplus-2.0.ipk",
+          "sha256": "b6c7a5e0beee08a24f1c48928101eb23a25f30053f5a2ddbb4f4af049c517064"
+        },
+        {
+          "filename": "gosatplus-ncam-15.2-r0.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__gosatplus-ncam-15.2-r0.ipk",
+          "sha256": "760ce6053bd9b7502ccb53e0fb32a5d0ce36900ad33805177da59db707f44282"
+        },
+        {
+          "filename": "gosatplus-oscam-11950-emu-r802.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__gosatplus-oscam-11950-emu-r802.ipk",
+          "sha256": "6c5789a9fe1a121b0c463a1f029ec8822701a1bd631ce84c857ef8c87843f8c7"
+        },
+        {
+          "filename": "ncam-15.2-r0.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__ncam-15.2-r0.ipk",
+          "sha256": "15e32d83e2326d9c0adaec1a34f61e7104bb3f2895bfd74f5bab3aad5c998838"
+        },
+        {
+          "filename": "oscam-11950-emu-802.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__oscam-11950-emu-802.ipk",
+          "sha256": "42f3a79e4c13928772a8553abaf034bbc282d60d43cde88b7d9b0f86870c1f80"
+        },
+        {
+          "filename": "powercam-3.0.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__powercam-3.0.ipk",
+          "sha256": "e1506d3d62f2700788dfb0c54a306df234560d80d15814ee5afbb2fc5bcfd932"
+        },
+        {
+          "filename": "powercam-ncam-15.2-r0.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__powercam-ncam-15.2-r0.ipk",
+          "sha256": "f011fe0fd2245df89e4021a039f245c26e0031e8f0578197372c7c789530be8f"
+        },
+        {
+          "filename": "powercam-oscam-11950-emu-r802.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__powercam-oscam-11950-emu-r802.ipk",
+          "sha256": "9341f2784d72e92ba0166f9f16eb7570a371f104a0efc5a3ded925a42508230e"
+        },
+        {
+          "filename": "revcam.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__revcam-spider-x__revcam.tar.gz",
+          "sha256": "3bd5b64065b2fb87994e69c4f2c330da9935f07d81f489075d2ffbc3e4d7db53"
+        },
+        {
+          "filename": "supcam-ncam-15.2-r0.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__supcam-ncam-15.2-r0.ipk",
+          "sha256": "15c603870e819f6718c1ae73dd1adc7bd93e4253287200a04387d66b929df2e2"
+        },
+        {
+          "filename": "supcam-oscam-11950-emu-r802.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__supcam-oscam-11950-emu-r802.ipk",
+          "sha256": "b4dbcd85dc1a5173a52e2296246cfecb841695d05e835b121dffcd1c5f22e172"
+        },
+        {
+          "filename": "ultracam-1.0.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__ultracam-1.0.ipk",
+          "sha256": "849878af35beda2dd749bb25dc20d88328fb3d1346ef969fc2e253d45833d2c8"
+        },
+        {
+          "filename": "ultracam-ncam-15.2-r0.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__ultracam-ncam-15.2-r0.ipk",
+          "sha256": "e9da3cfcc88dad7ed7f09e4ae214aef3a31414a0da360ee95bd22ce334742a47"
+        },
+        {
+          "filename": "ultracam-oscam-11950-emu-r802.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-mohamed-os--mohamed-os__ultracam-oscam-11950-emu-r802.ipk",
+          "sha256": "455c920b6b1b6b91061fd6a067e534a14348b352df62150b29ff5e8d3d43fa86"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-mohamed-os/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-moon",
+      "kind": "plugin",
+      "name": "O4T Moon",
+      "description": "ملفات O4T Moon — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-moon--moon__bootlogos-moon-1.0.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogos-moon-1.0.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-moon--moon__bootlogos-moon-1.0.tar.gz",
+          "sha256": "1d34367be189c88a00f57a0052384c31415f8adae06002faad294142228416ec"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-moon/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-multiboot-flashonline",
+      "kind": "plugin",
+      "name": "O4T Multiboot Flashonline",
+      "description": "ملفات O4T Multiboot Flashonline — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-multiboot-flashonline--multiboot-flashonline__multiboot-flashonline-7.1.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "multiboot-flashonline-7.1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-multiboot-flashonline--multiboot-flashonline__multiboot-flashonline-7.1.tar.gz",
+          "sha256": "d939fd65421a00f115c07a480e1a30147189d9e51ac72afef01d94f25015179a"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-multiboot-flashonline/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-multicamadder",
+      "kind": "plugin",
+      "name": "O4T Multicamadder",
+      "description": "ملفات O4T Multicamadder — مستضافة بواسطة Online4Tech. المطور الأصلي: Emil Nabil. المصدر: https://github.com/emilnabil/download-plugins.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-multicamadder--MultiCamAdder__MultiCamAdder_py3.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "MultiCamAdder_Dreambox.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-multicamadder--MultiCamAdder__MultiCamAdder_Dreambox.tar.gz",
+          "sha256": "ee44472f8042c9fcbedd30769314978993b6f3314050b17da1a7f051a1ad0b49"
+        },
+        {
+          "filename": "MultiCamAdder_py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-multicamadder--MultiCamAdder__MultiCamAdder_py2.tar.gz",
+          "sha256": "a889cf415bc4fd471dc32295076e89db1115334764d81c3a6cbf8bf7b7308265"
+        },
+        {
+          "filename": "MultiCamAdder_py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-multicamadder--MultiCamAdder__MultiCamAdder_py3.tar.gz",
+          "sha256": "85c934bbc1356eeaf6c8781966b349cc0254334301046a210ec540c0f9adf9f2"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-multicamadder/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-n-image",
+      "kind": "plugin",
+      "name": "O4T N Image",
+      "description": "ملفات O4T N Image — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openatv-py3.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "n-areadelta-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-areadelta-py2.tar.gz",
+          "sha256": "ab81089c491028a74d98f89f1b827b7b8b544bf964ff05d77ab6dbe153a73fdd"
+        },
+        {
+          "filename": "n-areadelta-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-areadelta-py3.tar.gz",
+          "sha256": "04f3495d487efd9d99b5cd3660a97dc1b99c611873e9e10dde27db1f37be6860"
+        },
+        {
+          "filename": "n-cobralibero-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-cobralibero-py2.tar.gz",
+          "sha256": "41bced7e0aeb54c63c5e71571cd6cc392a25a7f7627efe13316d84fb80037938"
+        },
+        {
+          "filename": "n-cobralibero-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-cobralibero-py3.tar.gz",
+          "sha256": "154091c16c6768513d84eea7b9c27727b2c14547e2af28251727f556e8462675"
+        },
+        {
+          "filename": "n-egami-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-egami-py2.tar.gz",
+          "sha256": "d73808aa1bbe6da3fc0c9c6513515fdd7c3dd5116974e5c9c7726062d6c91157"
+        },
+        {
+          "filename": "n-egami-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-egami-py3.tar.gz",
+          "sha256": "2eb48d92524523213ae3855ed7354556d6ba4ebe38f4430e41923a5e7917896d"
+        },
+        {
+          "filename": "n-nonsolosat-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-nonsolosat-py2.tar.gz",
+          "sha256": "cbcc5059298179fd7a5931c9bac35fcd2ffd100336b6122c56a53580623c4db8"
+        },
+        {
+          "filename": "n-nonsolosat-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-nonsolosat-py3.tar.gz",
+          "sha256": "0bf4b4f5014187805939c47a0bdd83d78b120e62e08df04674c5f74a802e81a0"
+        },
+        {
+          "filename": "n-novaler.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-novaler.tar.gz",
+          "sha256": "6989ba3f02bbfd69583f233a414dc821622f4d3be5f4404bd53acbc2cc477cb7"
+        },
+        {
+          "filename": "n-openatv-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openatv-py2.tar.gz",
+          "sha256": "a03b3057b02198273a023ecca08625cb3d506208bac23a1373f9b0dee8499d6e"
+        },
+        {
+          "filename": "n-openatv-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openatv-py3.tar.gz",
+          "sha256": "b23236acb4c0d7aa188e0c32d9d587175d7c10b08c74a3ed407dc3dc431983fd"
+        },
+        {
+          "filename": "n-openblackhole-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openblackhole-py2.tar.gz",
+          "sha256": "f0706913b4f4d2be5e5cbf34363a28de3b7e49b1fb6a1b5610a723ba3d3c513e"
+        },
+        {
+          "filename": "n-openblackhole-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openblackhole-py3.tar.gz",
+          "sha256": "90b7655319cadce18cb040234008cebddfa819749e8824e87fecba723f0553c0"
+        },
+        {
+          "filename": "n-opendroid-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-opendroid-py2.tar.gz",
+          "sha256": "0fa0b3f01a882a2ec37ee0a37e1a3cc9d8da9694d29e24f946ef2900f5becd7c"
+        },
+        {
+          "filename": "n-opendroid-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-opendroid-py3.tar.gz",
+          "sha256": "200c1a765bbd07350d8168742f98557ae41d6603f21c2b5cef57e962f8231b33"
+        },
+        {
+          "filename": "n-openeight-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openeight-py2.tar.gz",
+          "sha256": "8b0f0f0d08f2b65538661021c7a79ad60091fff1860556db833673d8c0a3c3ca"
+        },
+        {
+          "filename": "n-openeight-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openeight-py3.tar.gz",
+          "sha256": "91b8cef9a7baf577ce3ebc4b4a64596bde721df27589e3b0225a2f99ee2ae582"
+        },
+        {
+          "filename": "n-openfix-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openfix-py2.tar.gz",
+          "sha256": "bb1ffeb750948781b6c1e34b7dc1b4d2e732501d110b1a60bb317621e72ea345"
+        },
+        {
+          "filename": "n-openfix-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openfix-py3.tar.gz",
+          "sha256": "a99a38168f130a74f07c1d3a195d0fcb7e3945385d15a5df92515f247af5a7a6"
+        },
+        {
+          "filename": "n-openhdf-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openhdf-py2.tar.gz",
+          "sha256": "4fb5f04d88977629029c15f5895b1eb5127e34b96a8db19a5b99d9cc724903b0"
+        },
+        {
+          "filename": "n-openhdf-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openhdf-py3.tar.gz",
+          "sha256": "f66aff5ff925021f97d897a41c77c0e31a6c83954dbcfe92e8232edb56eaafff"
+        },
+        {
+          "filename": "n-opennfr-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-opennfr-py2.tar.gz",
+          "sha256": "51aa3b1447ae6fbf08b2c4967d1500e47a6bec40db6129a7ab98e194cbfcb77d"
+        },
+        {
+          "filename": "n-opennfr-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-opennfr-py3.tar.gz",
+          "sha256": "8d0921164f025efd53e456695b8f08e3ca15494275a80b4ab0f61d167f422c88"
+        },
+        {
+          "filename": "n-openpli-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openpli-py2.tar.gz",
+          "sha256": "67576dd4baeaa5415e0eaec9de99e311cab257a3917be1921621c24232da2706"
+        },
+        {
+          "filename": "n-openpli-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openpli-py3.tar.gz",
+          "sha256": "3c7430650fca7a299d31b08883992c19d4384af5d1c47b7494a0081740105f0a"
+        },
+        {
+          "filename": "n-openspa-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openspa-py2.tar.gz",
+          "sha256": "54316db2d54a5e058beafbb396fcf2afc54e7bd1c0b61e49092fa44c4b911879"
+        },
+        {
+          "filename": "n-openspa-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openspa-py3.tar.gz",
+          "sha256": "6e7f02b56f8a40a6dec29627c17f77ee3420a43914da287aaca27e66e031fcbc"
+        },
+        {
+          "filename": "n-opentr-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-opentr-py2.tar.gz",
+          "sha256": "d9ca66318fc9aae8a8f9ba31cd961508129a2c2888a5b598890327a91c60e0f3"
+        },
+        {
+          "filename": "n-opentr-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-opentr-py3.tar.gz",
+          "sha256": "46db666afb2a0ab7173211e945e1839e584afe46aee22a44db94513fda95824c"
+        },
+        {
+          "filename": "n-openvision-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openvision-py2.tar.gz",
+          "sha256": "e697ca01fcc1624a0401168796677aacd3c99bd94a4f169c9f8e8a3cc581ce88"
+        },
+        {
+          "filename": "n-openvision-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openvision-py3.tar.gz",
+          "sha256": "a74face250afa8d2bb7e9f870ad6bee09ed4543e24069556a87bedb3f518458a"
+        },
+        {
+          "filename": "n-openvix-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openvix-py2.tar.gz",
+          "sha256": "f846c49f1e348358684933a1a58e740502363b2cfac093b5a0ed05d269cad3ff"
+        },
+        {
+          "filename": "n-openvix-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-openvix-py3.tar.gz",
+          "sha256": "b7f9a24d982251030e42d572f3e7e1df77941f49ca5c0bc8e1e70f645e9bf9de"
+        },
+        {
+          "filename": "n-pkteam-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-pkteam-py2.tar.gz",
+          "sha256": "e020bcdb5ae63a3f2d27e819e10b8ce2cd48b9ff25e50e1671612687a75bcd95"
+        },
+        {
+          "filename": "n-pkteam-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-pkteam-py3.tar.gz",
+          "sha256": "51a081c3252a55bc9d7f2a87c25451ac438edb2c05d7099d64c92ce3c23add80"
+        },
+        {
+          "filename": "n-pure2-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-pure2-py2.tar.gz",
+          "sha256": "5293d157402a9c5017b667aad28903b8e379f63f30bef94a70f2bfb208a0e601"
+        },
+        {
+          "filename": "n-pure2-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-pure2-py3.tar.gz",
+          "sha256": "0951f3b599ee81172c96d0a43bf102d32b7842efc9bb564b22f251e1b12a1e15"
+        },
+        {
+          "filename": "n-satdreamgr-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-satdreamgr-py2.tar.gz",
+          "sha256": "9a920a06732718a0e2184cd906513a433e10f42c5f03b179d69a48d8506985a6"
+        },
+        {
+          "filename": "n-satdreamgr-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-satdreamgr-py3.tar.gz",
+          "sha256": "669c47d5e1ad41b731ceb992a7f4361471c4ebe8f194e9e182107468c7e916fe"
+        },
+        {
+          "filename": "n-satlodge-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-satlodge-py2.tar.gz",
+          "sha256": "52d4cdf031b351848d38d80e95152c11fdb12c7be7fe9ad28f07e558178666f9"
+        },
+        {
+          "filename": "n-satlodge-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-satlodge-py3.tar.gz",
+          "sha256": "04051892930275b07cc3e939d97f65cca280e9c0858bc90d2a9deff0f0ccf8b8"
+        },
+        {
+          "filename": "n-teamblue-py2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-teamblue-py2.tar.gz",
+          "sha256": "b5b4ac7d414d4fc13d4e7637325508dfe334fd88ba33c4c89daadc7a8cba0dcb"
+        },
+        {
+          "filename": "n-teamblue-py3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-n-image--n-image__n-teamblue-py3.tar.gz",
+          "sha256": "acae9e010e940630a2dc5c9ecd8f68ce263943f2be5d60189e0cd15f155fd138"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-n-image/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-nature",
+      "kind": "plugin",
+      "name": "O4T Nature",
+      "description": "ملفات O4T Nature — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-nature--nature__bootlogos-nature-1.0.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogos-nature-1.0.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-nature--nature__bootlogos-nature-1.0.tar.gz",
+          "sha256": "1b6912487ec824ca8709c78df0c5d33867511883fa1cc406c22ad2687b1728dc"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-nature/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-neoboot",
+      "kind": "plugin",
+      "name": "O4T Neoboot",
+      "description": "ملفات O4T Neoboot — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-lea.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "neoboot-2.05.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-2.05.tar.gz",
+          "sha256": "3d664f433b10c880e6e01b7085728edd8dbe33aa3ac9fd7cda673c6ee7ec6199"
+        },
+        {
+          "filename": "neoboot-5.8.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-5.8.tar.gz",
+          "sha256": "4759d769a44b075f81001b605a75e5762b6994aafb5b3732be407e557761d0eb"
+        },
+        {
+          "filename": "neoboot-8.20.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-8.20.tar.gz",
+          "sha256": "cf20f0774adbc62daf5454a767fa1bfa2af3a0399fa12784f0924d3b1f8e65e0"
+        },
+        {
+          "filename": "neoboot-9.11.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.11.tar.gz",
+          "sha256": "113681b31bad492d90c45eac6639cea6217fbddb5820458a5a002c0989a9e7b2"
+        },
+        {
+          "filename": "neoboot-9.32.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.32.tar.gz",
+          "sha256": "3e30e0c4d7b7d0cd3be269c5d875575fcd907aafd958e940779876f97b98eedb"
+        },
+        {
+          "filename": "neoboot-9.36.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.36.tar.gz",
+          "sha256": "9eb75ccdd3e3676bf8daacdd8f925d08adf8d7020a4811f16ec1331d57bb7631"
+        },
+        {
+          "filename": "neoboot-9.54.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.54.tar.gz",
+          "sha256": "ce6692aeaab409514dd197813647b0b5dd9874bb117435fbad9ef3ed09ae019f"
+        },
+        {
+          "filename": "neoboot-9.58-r3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.58-r3.tar.gz",
+          "sha256": "4d0da2ec846325ff1a9db26c1643b094228fbd80d18c6ec80b94813021be2576"
+        },
+        {
+          "filename": "neoboot-9.60.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.60.tar.gz",
+          "sha256": "7dec5e91794adbc4f6a9d9eff282f3e2a8c96148dddefd383b295325530b167c"
+        },
+        {
+          "filename": "neoboot-9.62.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.62.tar.gz",
+          "sha256": "672d1bdf481592e16a432a23291652213133848d251228fdd3c1460debe2c1c3"
+        },
+        {
+          "filename": "neoboot-9.65.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-9.65.tar.gz",
+          "sha256": "4af3aa370a3f59584696c693a151bc9b8c4e3dfe80044bec5971cb8efc8ee79b"
+        },
+        {
+          "filename": "neoboot-duo4k.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-duo4k.tar.gz",
+          "sha256": "a3173c1d770f1fd5b143e4d155974c6d48a1331f929a7497a74e4d183d07282a"
+        },
+        {
+          "filename": "neoboot-e2turk.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-e2turk.tar.gz",
+          "sha256": "3ead7c15f019c208702fa00fce828d1aac440588782b084119a5655ef0dea2d1"
+        },
+        {
+          "filename": "neoboot-lea.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-neoboot--neoboot__neoboot-lea.tar.gz",
+          "sha256": "66918daa9439e8e974f6d2b1875e43492b6d3649b5da4b6d9db31586e959ace3"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-neoboot/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-openatv-neutral",
+      "kind": "plugin",
+      "name": "O4T Openatv Neutral",
+      "description": "ملفات O4T Openatv Neutral — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-openatv-neutral--openatv-neutral__openatv.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "openatv.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-openatv-neutral--openatv-neutral__openatv.tar.gz",
+          "sha256": "0ecd35aca08e19da13d6f0a7a2069bc34247496362aaca2f1b87840797c622cf"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-openatv-neutral/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-openmultiboot",
+      "kind": "plugin",
+      "name": "O4T Openmultiboot",
+      "description": "ملفات O4T Openmultiboot — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-openmultiboot--openmultiboot__py3__openmultiboot.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "openmultiboot-2.6.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-openmultiboot--openmultiboot__openmultiboot-2.6.tar.gz",
+          "sha256": "6da637c3a993fdb20286ac64c87eb3ac802e82ffec316e78695729f43d7459d8"
+        },
+        {
+          "filename": "openmultiboot.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-openmultiboot--openmultiboot__py2__openmultiboot.tar.gz",
+          "sha256": "b501e672a11c88bcac8c776d14b7e30c970c2e17363d5ded0d15001a4ede7729"
+        },
+        {
+          "filename": "openmultiboot.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-multiboot-library-20261129/o4t-openmultiboot--openmultiboot__py3__openmultiboot.tar.gz",
+          "sha256": "d8dd1b814979b4737a8bae25ccdd44fceb5b38abeb55eec4949a05fcd510af66"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-openmultiboot/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-openpli-neutral",
+      "kind": "plugin",
+      "name": "O4T Openpli Neutral",
+      "description": "ملفات O4T Openpli Neutral — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-openpli-neutral--openpli-neutral__openpli.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "openpli.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-openpli-neutral--openpli-neutral__openpli.tar.gz",
+          "sha256": "9876b692e84f4e38190081fb01f6ddbcbf96500df3e219c1b51c9de57821a0c1"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-openpli-neutral/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-oscam-status",
+      "kind": "plugin",
+      "name": "O4T Oscam Status",
+      "description": "ملفات O4T Oscam Status — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-oscam-status--oscam-status__oscam-status.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "oscam-status.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-oscam-status--oscam-status__oscam-status.tar.gz",
+          "sha256": "6427bfdf2f425d581cace717bda824422cd2f3b87613921581876f868973f1f1"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-oscam-status/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-pulsesoftcamupdater",
+      "kind": "plugin",
+      "name": "O4T Pulsesoftcamupdater",
+      "description": "ملفات O4T Pulsesoftcamupdater — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-pulsesoftcamupdater--pulsesoftcamupdater__pulsesoftcamupdater.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "pulsesoftcamupdater.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-pulsesoftcamupdater--pulsesoftcamupdater__pulsesoftcamupdater.tar.gz",
+          "sha256": "052401a0f8060165d18e870db7fee8929c95a35289559aa2ee628d3d291dcefc"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-pulsesoftcamupdater/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-pure2-neutral",
+      "kind": "plugin",
+      "name": "O4T Pure2 Neutral",
+      "description": "ملفات O4T Pure2 Neutral — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-pure2-neutral--pure2-neutral__pure2.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "pure2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-pure2-neutral--pure2-neutral__pure2.tar.gz",
+          "sha256": "66c764a1652927ee9adf306a6805561b036e4e664fa66182733d54f73963527e"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-pure2-neutral/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-radiologo",
+      "kind": "plugin",
+      "name": "O4T Radiologo",
+      "description": "ملفات O4T Radiologo — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-9.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "radiologo-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-1.tar.gz",
+          "sha256": "5d1f75b4a94988a857219a3e5a2467ef80596293cdb2eabf329961b0b23363f7"
+        },
+        {
+          "filename": "radiologo-10.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-10.tar.gz",
+          "sha256": "46eb3879aa9dad7c3641bde41041a10ad9096d00def5a125bfa11d5317f51c42"
+        },
+        {
+          "filename": "radiologo-11.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-11.tar.gz",
+          "sha256": "eb093c34b0ee733f3d436a6431be9162277b1a9e2efc60e0b2356f84b3e404d4"
+        },
+        {
+          "filename": "radiologo-12.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-12.tar.gz",
+          "sha256": "d0617d6a7a81f0915f2ab3096aecb5bf050d3e473de9597e9a3271f5450324fb"
+        },
+        {
+          "filename": "radiologo-2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-2.tar.gz",
+          "sha256": "81570e6f1008878c8408fc23db1bf250ffc231de28d473e22b5ee19b1fa31a56"
+        },
+        {
+          "filename": "radiologo-3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-3.tar.gz",
+          "sha256": "7c0cd5b22bc3027a8cc9f8621510f9b82140c8f6aed11ae1ac0db23acc758610"
+        },
+        {
+          "filename": "radiologo-4.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-4.tar.gz",
+          "sha256": "f600195f6ce1aa7833bc63591a68799ec7e8d6f1cbefd0eab6dab08b576157cd"
+        },
+        {
+          "filename": "radiologo-5.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-5.tar.gz",
+          "sha256": "9873cab00082f94843aeadde5889344cb26d4de6770a245233671aeafd8d225e"
+        },
+        {
+          "filename": "radiologo-6.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-6.tar.gz",
+          "sha256": "cb57c3e2e52e64700108430e8f666450386604b2b3ffd1087779cd2065983111"
+        },
+        {
+          "filename": "radiologo-7.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-7.tar.gz",
+          "sha256": "9bc70f8e4fd67749bcacad77ca7c6bde618c9bf09fb254bc32f4abde8f4c7712"
+        },
+        {
+          "filename": "radiologo-8.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-8.tar.gz",
+          "sha256": "7ec948b043ebb64ecf2aae126ffbf27eda1ec8a662957a02fb8e06c5e419172e"
+        },
+        {
+          "filename": "radiologo-9.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-radiologo--radiologo__radiologo-9.tar.gz",
+          "sha256": "16220548ec2318c5df8f7a7a022a25d38ef5cd081bfebec0da9612aca2328f2c"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-radiologo/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-raed",
+      "kind": "plugin",
+      "name": "O4T Raed",
+      "description": "ملفات O4T Raed — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-raed--raed__ncam-15.7-r0.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "ncam-15.7-r0.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-raed--raed__ncam-15.7-r0.ipk",
+          "sha256": "976063d0d9d621d0096c752546efed39efd24be036ebcbb6f8187c5a29049527"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-raed/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-ramadan",
+      "kind": "plugin",
+      "name": "O4T Ramadan",
+      "description": "ملفات O4T Ramadan — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-ramadan--ramadan__bootlogos-ramadan-1.0.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogos-ramadan-1.0.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-ramadan--ramadan__bootlogos-ramadan-1.0.tar.gz",
+          "sha256": "6a2bad0b6fd096caa92381964d9b1d5659e5bef36add38b27bc40689fe296796"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-ramadan/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-samur",
+      "kind": "plugin",
+      "name": "O4T Samur",
+      "description": "ملفات O4T Samur — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-samur--samur__oscam-11838-emu-802.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "oscam-11838-emu-802.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-samur--samur__oscam-11838-emu-802.ipk",
+          "sha256": "dad5d6d8215b2f0b0bcc065f5634bc2d23022c821d4cf1568a97348939d12036"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-samur/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-servereaglesat",
+      "kind": "plugin",
+      "name": "O4T Servereaglesat",
+      "description": "ملفات O4T Servereaglesat — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-servereaglesat--servereaglesat__servereaglesat.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "servereaglesat.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-servereaglesat--servereaglesat__servereaglesat.tar.gz",
+          "sha256": "282df8fa582597335b37f2c102fb4f78e13a54a7d9b697fc14534536c76fa786"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-servereaglesat/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-simple-zoom-panel",
+      "kind": "plugin",
+      "name": "O4T Simple Zoom Panel",
+      "description": "ملفات O4T Simple Zoom Panel — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-simple-zoom-panel--simple-zoom-panel__simple-zoom-panel.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "simple-zoom-panel.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-simple-zoom-panel--simple-zoom-panel__simple-zoom-panel.tar.gz",
+          "sha256": "59f277c4ae34825024f375bf8cec6004e47eb752a75b15b6276f05aa5ebd36fe"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-simple-zoom-panel/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-smart",
+      "kind": "plugin",
+      "name": "O4T Smart",
+      "description": "ملفات O4T Smart — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-smart--smart__bootlogos-smart-1.0.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogos-smart-1.0.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-smart--smart__bootlogos-smart-1.0.tar.gz",
+          "sha256": "a8cca5cd613ecad0085cd5f2d37c89f8f6f4647383320912442d11c78116b5bc"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-smart/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-spinner",
+      "kind": "plugin",
+      "name": "O4T Spinner",
+      "description": "ملفات O4T Spinner — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__openatv-original.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "openatv-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__openatv-1.tar.gz",
+          "sha256": "449b9fdb25b85049efcd0203b1e93714e246fa72a5430b57fbd8e70baf2e6410"
+        },
+        {
+          "filename": "openatv-2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__openatv-2.tar.gz",
+          "sha256": "5095f622a6a6ed1d49011a836321995d8d19384192d10e540f1a544151a1d2cc"
+        },
+        {
+          "filename": "openatv-3.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__openatv-3.tar.gz",
+          "sha256": "c279ad86cfe4742ea5e771603c45bd61403a484fdf268847d89f568829a1e3d2"
+        },
+        {
+          "filename": "openatv-original.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__openatv-original.tar.gz",
+          "sha256": "e4d62a5391610cbc772476c3b4725d845b9e17ff2579ce8939a4f0ae5833618f"
+        },
+        {
+          "filename": "spinner-barcelona-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-barcelona-1.tar.gz",
+          "sha256": "b8197bfbdf8365d5049b4e84a16e0cb8b9ec708bf8e0421e15a2d8c34fb77715"
+        },
+        {
+          "filename": "spinner-bayern-munich-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-bayern-munich-1.tar.gz",
+          "sha256": "4c833ba55f09c24cc04808f2958d87f33d24235cf4ef486cdba84d8e3eacfce3"
+        },
+        {
+          "filename": "spinner-chelsea-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-chelsea-1.tar.gz",
+          "sha256": "593128bed707903709e7d37482027da09d17d4cce3e95b83717a886138860602"
+        },
+        {
+          "filename": "spinner-clock-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-clock-1.tar.gz",
+          "sha256": "16765703e3db2104204f0410dd5c5477c22c3087f4ec065af34361ce9566780f"
+        },
+        {
+          "filename": "spinner-clock-2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-clock-2.tar.gz",
+          "sha256": "11803483f2a90fe4a40fd9288018f442f59fd21f9a0fbc4de11793fe953ce7c5"
+        },
+        {
+          "filename": "spinner-dortmund-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-dortmund-1.tar.gz",
+          "sha256": "944b5c63b7d0e14b2e67c51257a7d78bbf1ba3bb4f4f1bf21dfd656841369e92"
+        },
+        {
+          "filename": "spinner-hdglass17-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-hdglass17-1.tar.gz",
+          "sha256": "76475cae8998b913fb7609c689ea278e02c3120c528dd73cec09717bfe678e38"
+        },
+        {
+          "filename": "spinner-liverpool-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-liverpool-1.tar.gz",
+          "sha256": "9bf5792ab099600f0a573722e770eb22122ad24539bfa5d3148ec70f1cfbc0b1"
+        },
+        {
+          "filename": "spinner-loading-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-loading-1.tar.gz",
+          "sha256": "cafd6f9b0172268edbfe91c5c7b9f81e7868d25dc611f9e190320e717c68065a"
+        },
+        {
+          "filename": "spinner-loading-2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-loading-2.tar.gz",
+          "sha256": "5ab57855496de3d8be3240e917bbc866801499d165d5b1c434feaeefb5dadbc9"
+        },
+        {
+          "filename": "spinner-manutd-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-manutd-1.tar.gz",
+          "sha256": "91649b62d3d9612dfcfa114748f6b09f08baac2a66683ccee7c49a7eec314824"
+        },
+        {
+          "filename": "spinner-pingu-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-pingu-1.tar.gz",
+          "sha256": "95958765783540794f5a7b824b9808cc80495eeeecd8de6e7fce1d41e33a6669"
+        },
+        {
+          "filename": "spinner-realmadrid-1.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-spinner--spinner__spinner-realmadrid-1.tar.gz",
+          "sha256": "4995ab42458f98ca2e78b18bb00f50684bddee53875d243aa7b191b565597017"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-spinner/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-support",
+      "kind": "plugin",
+      "name": "O4T Support",
+      "description": "ملفات O4T Support — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-support--support__support-2-r0.2.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "support-2-r0.2.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-support--support__support-2-r0.2.ipk",
+          "sha256": "36c04ecbbdb891091a82a85b882fa21fde16f74741869f0fef5baedcf3bea7d2"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-support/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-vu",
+      "kind": "plugin",
+      "name": "O4T Vu",
+      "description": "ملفات O4T Vu — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/display.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-vu--vu-__bootlogos-vu--1.0.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "bootlogos-vu+-1.0.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-bootlogos-library-20261129/o4t-vu--vu-__bootlogos-vu--1.0.tar.gz",
+          "sha256": "88eb62ffb85715f2c0ecf561492892b9e8534d8746950c9991750d8561bc1db8"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-vu/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-youchie",
+      "kind": "plugin",
+      "name": "O4T Youchie",
+      "description": "ملفات O4T Youchie — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat / MOHAMED_OS / Levi45 / fairbird. المصدر: https://gitlab.com/eliesat/softcams.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-youchie--youchie__oscam-11886-emu-803.ipk",
+      "package_format": "ipk",
+      "available_packages": [
+        {
+          "filename": "oscam-11886-emu-803.ipk",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-youchie--youchie__oscam-11886-emu-803.ipk",
+          "sha256": "5f2049516c845bed4ea5670a1c756a3d1e2bae6843526edbb004fadbdf1a17bf"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-youchie/latest.json",
+      "install_url": ""
+    },
+    {
+      "id": "o4t-zoom",
+      "kind": "plugin",
+      "name": "O4T Zoom",
+      "description": "ملفات O4T Zoom — مستضافة بواسطة Online4Tech. المطور الأصلي: ElieSat. المصدر: https://gitlab.com/eliesat/extensions.git.",
+      "status": "published",
+      "latest_version": "2026-11-29",
+      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-zoom--zoom__zoom-1.1.2.tar.gz",
+      "package_format": "tar.gz",
+      "available_packages": [
+        {
+          "filename": "zoom-1.1.2.tar.gz",
+          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/o4t-gaps-softcams-library-20261129/o4t-zoom--zoom__zoom-1.1.2.tar.gz",
+          "sha256": "5dd7e12ff598df1c6ee9a506714c1215999d918ccc0ba4e9e841b0e40deab55a"
+        }
+      ],
+      "icon": "",
+      "screenshots": [],
+      "supported_models": [],
+      "compatibility_status": "unverified",
+      "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/o4t-zoom/latest.json",
+      "install_url": ""
+    },
+    {
       "id": "screenrecorder",
       "kind": "plugin",
       "name": "Screenrecorder",
@@ -350,357 +2348,6 @@
       "supported_models": [],
       "compatibility_status": "unverified",
       "latest_manifest": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/softwaremanager/latest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-store",
-      "kind": "plugin",
-      "name": "متجر سكاي بلو الرسمي",
-      "description": "المتجر الرسمي لإضافات SkyBlue والسكنات والبيكونات وملفات القنوات والنسخ السحابي.",
-      "status": "published",
-      "latest_version": "0.9.10",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-store--enigma2-plugin-extensions-skybluestore_0.9.10_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-store--enigma2-plugin-extensions-skybluestore_0.9.10_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-store--enigma2-plugin-extensions-skybluestore_0.9.10_all.ipk",
-          "sha256": "cd4999013c94229d591ed851bab2732f8c1b1fb58296ca75145e41974755775a"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluestore_0.9.10_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-e2",
-      "kind": "plugin",
-      "name": "سكاي بلو E2",
-      "description": "بلجن تشغيل الشيرنج والأقمار الصناعية وفتح فيدات BISS. يتطلب كود تفعيل حسب المصدر.",
-      "status": "published",
-      "latest_version": "1.8.41",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-e2--enigma2-plugin-extensions-skyblue_1.8.41_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-e2--enigma2-plugin-extensions-skyblue_1.8.41_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-e2--enigma2-plugin-extensions-skyblue_1.8.41_all.ipk",
-          "sha256": "7bbfcc0bc1bd18bf1698e62c6699554145afc036620a8537a7f088814e166e95"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblue_1.8.41_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-iptv",
-      "kind": "plugin",
-      "name": "سكاي بلو IPTV",
-      "description": "مشغل IPTV للأفلام والقنوات مع دعم Xtream وM3U وStalker وأجهزة Amlogic. يتطلب مراجعة التوافق والتفعيل.",
-      "status": "published",
-      "latest_version": "13.1.0",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-iptv--enigma2-plugin-extensions-skyblueiptv_13.1.0_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-iptv--enigma2-plugin-extensions-skyblueiptv_13.1.0_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-iptv--enigma2-plugin-extensions-skyblueiptv_13.1.0_all.ipk",
-          "sha256": "52170d4b7eb040729bc594d750e526bea0690f047328bfc69e8e5028ea540fb5"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblueiptv_13.1.0_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-browser",
-      "kind": "plugin",
-      "name": "متصفح سكاي بلو",
-      "description": "متصفح 4K ويوتيوب مع خدمات سحابية؛ تحقق من متطلبات الخدمة قبل التثبيت.",
-      "status": "published",
-      "latest_version": "9.3.1",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-browser--enigma2-plugin-extensions-skybluebrowser_9.3.1_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-browser--enigma2-plugin-extensions-skybluebrowser_9.3.1_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-browser--enigma2-plugin-extensions-skybluebrowser_9.3.1_all.ipk",
-          "sha256": "772d9f91b0be8bb7752f9dc9aeddf3ee19cb2d1fc9c0925b0f0cfd0438c0fd19"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluebrowser_9.3.1_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-subtitles",
-      "kind": "plugin",
-      "name": "سكاي بلو للترجمة",
-      "description": "أدوات ترجمة DVB وTeletext وملفات SRT والترجمة الصوتية وفق وصف المصدر.",
-      "status": "published",
-      "latest_version": "0.4.33",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-subtitles--enigma2-plugin-extensions-skyblue-subtitles_0.4.33_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-subtitles--enigma2-plugin-extensions-skyblue-subtitles_0.4.33_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-subtitles--enigma2-plugin-extensions-skyblue-subtitles_0.4.33_all.ipk",
-          "sha256": "98cbe3cf87a56da99aa53529d060fd4d142819cff0a3b6f1923f799f17faac9d"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblue-subtitles_0.4.33_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-signal",
-      "kind": "plugin",
-      "name": "سكاي بلو للإشارة",
-      "description": "عرض قوة وجودة الإشارة ومعلومات القناة ومؤشرات الاستقبال.",
-      "status": "published",
-      "latest_version": "1.3.1",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-signal--enigma2-plugin-extensions-skybluesignal_1.3.1_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-signal--enigma2-plugin-extensions-skybluesignal_1.3.1_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-signal--enigma2-plugin-extensions-skybluesignal_1.3.1_all.ipk",
-          "sha256": "3d3b29e3c07a306869f757d81c8c7d8abfc3fec4fce0b37dc7d1af719fea6fe8"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluesignal_1.3.1_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-422",
-      "kind": "plugin",
-      "name": "سكاي بلو فيدات 4:2:2",
-      "description": "مشغل فيدات 4:2:2 لأجهزة Enigma2 4K حسب وصف الناشر.",
-      "status": "published",
-      "latest_version": "1.1.4",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-422--enigma2-plugin-extensions-skyblue422_1.1.4_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-422--enigma2-plugin-extensions-skyblue422_1.1.4_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-422--enigma2-plugin-extensions-skyblue422_1.1.4_all.ipk",
-          "sha256": "eba5fa85355e7fe76bee44bd09e4424ae60ae6a982c2f94a89a5f4658c06a08c"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblue422_1.1.4_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-chroma",
-      "kind": "plugin",
-      "name": "سكاي بلو كروما",
-      "description": "تلوين وإبراز القنوات والباقات داخل قائمة القنوات.",
-      "status": "published",
-      "latest_version": "2.0.0",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-chroma--enigma2-plugin-extensions-skybluechroma_2.0.0_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-chroma--enigma2-plugin-extensions-skybluechroma_2.0.0_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-chroma--enigma2-plugin-extensions-skybluechroma_2.0.0_all.ipk",
-          "sha256": "051a0d17182a2c4953bacfb72ec376c97dc8d4c6b39c5817b5ee71967a7b0a43"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluechroma_2.0.0_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-randomscan",
-      "kind": "plugin",
-      "name": "سكاي بلو RandomScan",
-      "description": "بحث أعمى عن الترددات والفيدات مع اكتشاف عبر NIT.",
-      "status": "published",
-      "latest_version": "1.0.1",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-randomscan--enigma2-plugin-extensions-skyblueblindscan_1.0.1_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-randomscan--enigma2-plugin-extensions-skyblueblindscan_1.0.1_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-randomscan--enigma2-plugin-extensions-skyblueblindscan_1.0.1_all.ipk",
-          "sha256": "91e01f6787b44e0385f852b32056c010b47e7bfdd266f6a7379138089e685fef"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblueblindscan_1.0.1_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-scan",
-      "kind": "plugin",
-      "name": "سكاي بلو Scan",
-      "description": "أدوات البحث السريع والمنظم عن القنوات والترددات.",
-      "status": "published",
-      "latest_version": "0.4.7",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-scan--enigma2-plugin-extensions-skybluescan_0.4.7_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-scan--enigma2-plugin-extensions-skybluescan_0.4.7_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-scan--enigma2-plugin-extensions-skybluescan_0.4.7_all.ipk",
-          "sha256": "49d9a75427880c8f1efda24d8ed5e38dd4c75c79084a18aa93695f48392bf155"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluescan_0.4.7_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-picon",
-      "kind": "plugin",
-      "name": "SkyBlue AI Picon",
-      "description": "تصميم وتحميل شعارات القنوات (Picons) وتحديثها تلقائياً حسب بيانات القناة.",
-      "status": "published",
-      "latest_version": "1.5.5",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-picon--enigma2-plugin-extensions-skybluepicon_1.5.5_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-picon--enigma2-plugin-extensions-skybluepicon_1.5.5_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-picon--enigma2-plugin-extensions-skybluepicon_1.5.5_all.ipk",
-          "sha256": "0d7d5b0da44ef9a5a613e433116e6a8d8f793dc3e8a8a2d227bd2837a8b0a932"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluepicon_1.5.5_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-display",
-      "kind": "plugin",
-      "name": "SkyBlue Display Studio",
-      "description": "تخصيص شاشة العرض الأمامية LCD/VFD لأجهزة Enigma2 4K.",
-      "status": "published",
-      "latest_version": "3.3-r1",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-display--enigma2-plugin-extensions-skybluedisplay_3.3-r1_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-display--enigma2-plugin-extensions-skybluedisplay_3.3-r1_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-display--enigma2-plugin-extensions-skybluedisplay_3.3-r1_all.ipk",
-          "sha256": "02a63695d5fe5d1d9a2907cf7b66e1374455de1d998de15cc5e5ab1328bcbc4a"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skybluedisplay_3.3-r1_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
-      "install_url": ""
-    },
-    {
-      "id": "skyblue-skins",
-      "kind": "plugin",
-      "name": "استوديو سكنات سكاي بلو",
-      "description": "حزمة سكنات Full HD مع دعم Python 3 وصور Enigma2 متعددة.",
-      "status": "published",
-      "latest_version": "1.0.2",
-      "package_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-skins--enigma2-plugin-extensions-skyblueskins_1.0.2_all.ipk",
-      "package_format": "ipk",
-      "available_packages": [
-        {
-          "filename": "skyblue-skins--enigma2-plugin-extensions-skyblueskins_1.0.2_all.ipk",
-          "download_url": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-skins--enigma2-plugin-extensions-skyblueskins_1.0.2_all.ipk",
-          "sha256": "b46158687a688fb6339e9925ceabb9695590e449adea607f103487e3d654da0c"
-        }
-      ],
-      "source_url": "https://updates.skyblue1.us/e2/enigma2-plugin-extensions-skyblueskins_1.0.2_all.ipk",
-      "source_label": "تحميل من المصدر الرسمي SkyBlue",
-      "source_host": "updates.skyblue1.us",
-      "icon": "",
-      "screenshots": [],
-      "supported_models": [],
-      "compatibility_status": "unverified",
-      "compatibility_note": "تم التحقق من بنية IPK وتطابق الإصدار؛ التوافق العملي لم يُختبر بعد.",
-      "latest_manifest": "https://github.com/online4tech/Online4Tech-Repository/releases/download/skyblue-ipk-47419932240/skyblue-manifest.json",
       "install_url": ""
     }
   ]
